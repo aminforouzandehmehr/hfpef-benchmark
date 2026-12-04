@@ -1,0 +1,199 @@
+dataset,nuclei,subset,statistic,rho,lo,hi,n_genes,kind
+HFD+L-NAME | GSE284354,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.016466743314525602,-0.11896265674141064,0.15129462602255966,638,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.0927783406277216,-0.0020893074613272653,0.18599089102678343,633,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.06040971517548482,0.0043343835388267036,0.11610632078932338,637,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.06549040895486756,-0.015965727145757894,0.1460829836468973,637,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.07326688961104322,0.008569850038247014,0.1373530936461042,639,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.08300409777090773,5.855407913237428e-4,0.16430259915332046,635,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.29326880871596767,-0.42019134828541727,-0.15509173417142236,634,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.29326880871596767,0.15254276389289842,0.42233877446904,634,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.09862639473908089,0.027358757392295527,0.16889649008065874,622,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,0.23328831459505545,0.09045740203648873,0.3667156456689157,612,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.6118670043594677,-0.69263839973875585,-0.5159399031615313,612,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.09176649193545332,-0.1763534868347038,-0.005834109838117105,913,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.06771116212819953,-0.10342666285895571,-0.03182127410191333,912,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.06539508015704695,-0.15380843197071986,0.02405710318726288,918,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,0.02559963940755502,-0.025280290227802024,0.07634728394006682,903,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.025262772117769637,-0.07576894793475215,0.025372700450366603,924,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.05359618712513376,-0.10013874173725364,-0.0068195914580189915,914,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.1247909559148309,-0.1921151233540074,-0.05629769748574796,901,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,0.1247909559148309,0.05359691317415112,0.1947227417123733,901,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.10608653396796301,-0.15313608545969706,-0.05855711237850419,896,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,0.3436455502489253,0.2196132319592613,0.45674548673738263,889,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,all genes with a between-disease difference,HFpEF minus DCM contrast,-0.5429628065228271,-0.6269585893606828,-0.4464885325093047,889,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.05233639169197637,-0.15799685243310188,0.2581264828475484,331,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.10132044586310225,-0.03297543150339615,0.23202252490805345,328,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.07739294300474953,-0.01358573754056355,0.16710072694056705,333,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.07460738260536018,-0.02485528155407581,0.1726074572890282,331,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.0168939508366889,-0.10719927587925421,0.14046889844561036,334,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.05021506799536602,-0.08410860442078441,0.18274635458385613,331,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,-0.36798814553123627,-0.5126342778618089,-0.20303085941683655,331,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.36798814553123627,0.20419111975849358,0.5117413787713178,331,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.0920681409121064,-0.005442781124872383,0.18784466515863804,326,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,0.5015931117259286,0.41144102373416347,0.5820255167253583,317,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,HFpEF effect supported,HFpEF minus DCM contrast,-0.4042335676406802,-0.5398110057699986,-0.2482146853173528,317,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,-0.047882016178920336,-0.17363749994842737,0.0794099485813108,419,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,-0.15560081104497234,-0.22149699215954183,-0.08829003848176441,418,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,-0.005902063251479842,-0.12301126142794575,0.11136925313180535,424,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,0.05237494519124116,-0.04169108071301711,0.14552064413477545,412,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,0.03479602895157186,-0.03070576243786313,0.10000023289892715,426,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,0.003748283374793186,-0.08916131726356033,0.09659321632813027,422,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,-0.10570295950489716,-0.1815829901207225,-0.028571647183155545,414,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,0.10570295950489716,0.02628976865492487,0.18379037310595361,414,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,-0.11848788645491287,-0.1942079739606091,-0.041364199236461716,413,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,0.629845994612737,0.5569558231153867,0.6931079288581066,429,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,HFpEF effect supported,HFpEF minus DCM contrast,-0.25991735516111647,-0.40134636664744366,-0.10638269897703717,429,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,changed in DCM only,HFpEF minus DCM contrast,-0.03269846674673572,-0.15440367601450578,0.08998423738346276,294,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.09966486449257465,0.008493252583802475,0.18919313663573215,292,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.03264500804090201,-0.0076231222458493526,0.07280743436817462,291,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.05341903025406456,-0.047022181696271974,0.15279083723439071,293,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.12597743946278742,0.01266932086595659,0.2360912752760693,292,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.12043533823728576,0.0688127232765483,0.1714147266173464,291,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,changed in DCM only,HFpEF minus DCM contrast,-0.225554255810095,-0.34073535342949984,-0.10370247077963674,290,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.225554255810095,0.09984196594175995,0.34417877459586316,290,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,changed in DCM only,HFpEF minus DCM contrast,0.10300696080193222,0.028106326953906056,0.176757379127512,283,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,changed in DCM only,HFpEF minus DCM contrast,-0.1150278815956059,-0.3078271564628287,0.08684546440703807,280,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,changed in DCM only,HFpEF minus DCM contrast,-0.7898588856280947,-0.8296957308080964,-0.7420174565128299,280,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.12604975479120467,-0.21074796945234248,-0.03947307607478969,450,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.0012514510605122014,-0.058580196108583456,0.056085521181538894,450,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.11466549401613196,-0.19859229943525158,-0.029069266684192237,452,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.002301846929890451,-0.068480053356741,0.06389652787889538,449,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.07489281970409695,-0.14659374374601028,-0.002409045737474507,456,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.0870577284221427,-0.16387455043504937,-0.009191492246943597,450,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.1326808993213849,-0.21525323020642959,-0.04822484453225943,446,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,0.1326808993213849,0.044978378350902015,0.21835383347813092,446,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.09977755759169708,-0.1598767196395062,-0.03894144550875474,441,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,0.01390334520046242,-0.1691945134576783,0.19607353317597417,423,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,changed in DCM only,HFpEF minus DCM contrast,-0.7750912597273673,-0.815858484644503,-0.726657163652986,423,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.06932563079680117,-0.08676205273377954,0.22209123264799566,638,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.037935559919281166,-0.037039971056772904,0.11248639894820853,633,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.0490038721574464,0.007453354048362426,0.0903854674838959,637,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,all genes with a between-disease difference,HFpEF vs control,-0.002962232053572041,-0.07182390601448393,0.06592754701487323,637,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.03454503815707626,-0.01936694788099904,0.08825672078645114,639,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.042601908639494986,-0.015954507780573106,0.10086709806212076,635,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,all genes with a between-disease difference,HFpEF vs control,-0.2571013016992093,-0.3708514163352992,-0.13575094736368887,634,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.2571013016992093,0.1336272620513379,0.37271537380446956,634,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,all genes with a between-disease difference,HFpEF vs control,0.05387079451377851,-0.011648791219338758,0.1189297801878378,622,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,all genes with a between-disease difference,HFpEF vs control,0.6153219248092098,0.5315710255357196,0.6871575221957842,612,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,all genes with a between-disease difference,HFpEF vs control,-0.11134712524186918,-0.21379590812347538,-0.006475689773873972,612,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.026370709539744165,-0.16385996173558656,0.11212351554278001,913,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.10997877745380796,-0.1541817393872831,-0.06533645401189862,912,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.06240213912875384,-0.14801907166207187,0.024143176359386922,918,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,0.05973069194871536,-0.005899109795917133,0.12484813021186669,903,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.024842048353750448,-0.07097781773656689,0.021399782656306043,924,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.06678654280527745,-0.11428497844881104,-0.018983461050323034,914,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.12568935282528423,-0.19053248603469852,-0.05975421347592305,901,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,0.12568935282528423,0.057334288656223385,0.19287149613337823,901,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.118715341532158,-0.17618454279607512,-0.060439603856031025,896,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,0.6204150885023058,0.5489255353014375,0.6828940463423907,889,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,all genes with a between-disease difference,HFpEF vs control,-0.1246826783796325,-0.2253198424507168,-0.021412993385010737,889,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,HFpEF effect supported,HFpEF vs control,0.0651312956013146,-0.13779956672936258,0.262814284575678,331,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,HFpEF effect supported,HFpEF vs control,0.07462022906327082,-0.05794575083579813,0.20460025805211154,328,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,HFpEF effect supported,HFpEF vs control,0.08140322150757094,-0.005745222208036306,0.16732445448299038,333,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,HFpEF effect supported,HFpEF vs control,0.02793512808781077,-0.04607059113416579,0.10163587746875632,331,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,HFpEF effect supported,HFpEF vs control,0.06843169371729177,-0.04451481340112334,0.17965085914733853,334,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,HFpEF effect supported,HFpEF vs control,0.11582974416848046,0.024137104371934934,0.20558981970589446,331,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,HFpEF effect supported,HFpEF vs control,-0.28507795062229563,-0.4176883913152564,-0.1405754066783465,331,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,HFpEF effect supported,HFpEF vs control,0.28507795062229563,0.14160141695862605,0.4168238017108316,331,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,HFpEF effect supported,HFpEF vs control,0.08413186504933017,-0.014015267533230548,0.18067328889944836,326,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,HFpEF effect supported,HFpEF vs control,0.7322899069578959,0.6619608128501133,0.789837306125525,317,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,HFpEF effect supported,HFpEF vs control,-0.077457250262307,-0.23089262242642702,0.07973708361192221,317,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,HFpEF effect supported,HFpEF vs control,0.03459614461635125,-0.16050500565766657,0.2270955362460406,419,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,HFpEF effect supported,HFpEF vs control,-0.17426546939041557,-0.24301800185694922,-0.10377081113819192,418,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,HFpEF effect supported,HFpEF vs control,-0.029515581187796697,-0.1572503086753054,0.09919047858633985,424,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,HFpEF effect supported,HFpEF vs control,0.09925201777865578,-2.808320849244351e-4,0.19683762101111285,412,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,HFpEF effect supported,HFpEF vs control,0.015461581920837424,-0.05479683677457085,0.0855676508672273,426,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,HFpEF effect supported,HFpEF vs control,-0.009636504692722222,-0.10233442066037793,0.08322733422772109,422,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,HFpEF effect supported,HFpEF vs control,-0.1018059547348653,-0.18373794080712696,-0.018469156746938917,414,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,HFpEF effect supported,HFpEF vs control,0.1018059547348653,0.016918029041865526,0.18523674417162983,414,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,HFpEF effect supported,HFpEF vs control,-0.12431255926318104,-0.21348577433078395,-0.033085018913794034,413,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,HFpEF effect supported,HFpEF vs control,0.7568310328834831,0.7016026138368683,0.8030208782523798,429,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,HFpEF effect supported,HFpEF vs control,-0.030535646590521857,-0.18326467634618485,0.12363270888187203,429,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,changed in DCM only,HFpEF vs control,0.04799472868839235,-0.042100367600278105,0.13731557876946965,294,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,changed in DCM only,HFpEF vs control,0.0015056979608490597,-0.07398134674120192,0.0769755867048565,292,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,changed in DCM only,HFpEF vs control,0.015300043299025753,-0.044691681445382055,0.07518181422511344,291,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,changed in DCM only,HFpEF vs control,-0.03348953125699835,-0.1132694191227054,0.04671944107639403,293,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,changed in DCM only,HFpEF vs control,0.02281932270914115,-0.08019024749278734,0.12534663860489262,292,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,changed in DCM only,HFpEF vs control,-0.022863250492855702,-0.08090054850865837,0.03532856019521579,291,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,changed in DCM only,HFpEF vs control,-0.11684329162600543,-0.20522163687835743,-0.026574842760599002,290,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,changed in DCM only,HFpEF vs control,0.11684329162600543,0.023360150305390813,0.2083008197233802,290,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,changed in DCM only,HFpEF vs control,0.013210535342162604,-0.061876434099458866,0.0881488104290797,283,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,changed in DCM only,HFpEF vs control,0.3583765223823606,0.260712393866149,0.44877978654085776,280,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,changed in DCM only,HFpEF vs control,-0.20097960135700274,-0.23819655011813398,-0.16317327486355176,280,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.08521098663004942,-0.17972925702500203,0.010866213612858281,450,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.011349841290852274,-0.07740749985123431,0.054807031479185586,450,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.09835436172569924,-0.1467701369310307,-0.04946845888046104,452,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,changed in DCM only,HFpEF vs control,0.030161832781780622,-0.030667771843999835,0.09076883962855199,449,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.06854261255370034,-0.1288582792709571,-0.0077216810733050515,456,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.09941312908013905,-0.14348563875391607,-0.054947084290005256,450,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.15181573235468385,-0.22138726997001984,-0.08070664106179644,446,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,changed in DCM only,HFpEF vs control,0.15181573235468385,0.07949462759240715,0.22254700924785487,446,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,changed in DCM only,HFpEF vs control,-0.08973930673804795,-0.14572723868122683,-0.033178400571078376,441,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,changed in DCM only,HFpEF vs control,0.35919572148183754,0.25860029920098987,0.452084009481919,423,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,changed in DCM only,HFpEF vs control,-0.25364177491461204,-0.3009406013483803,-0.20509811022931024,423,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,all genes with a between-disease difference,DCM vs control,0.02003360371566128,-0.07584536548200226,0.11554550682282369,638,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,all genes with a between-disease difference,DCM vs control,-0.063818202630663,-0.1499340256725612,0.023258640770469647,633,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,all genes with a between-disease difference,DCM vs control,-0.0038518778277110174,-0.04951730098506683,0.041829616101207195,637,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,all genes with a between-disease difference,DCM vs control,-0.07127143439853616,-0.15883525117653188,0.01740485508116657,637,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,all genes with a between-disease difference,DCM vs control,-0.025855296657797476,-0.09215669710223132,0.04067435225694466,639,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,all genes with a between-disease difference,DCM vs control,-0.04019577250365308,-0.11733936250979357,0.03743000778814175,635,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,all genes with a between-disease difference,DCM vs control,0.2695247113399762,0.15872529003640662,0.37361988593070905,634,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,all genes with a between-disease difference,DCM vs control,-0.2695247113399762,-0.3758959630980341,-0.1561429537902168,634,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,all genes with a between-disease difference,DCM vs control,-0.0551752987390939,-0.1190737836537634,0.009178344545896755,622,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,all genes with a between-disease difference,DCM vs control,0.02096883334866506,-0.11998724670440848,0.16109620441308228,612,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,all genes with a between-disease difference,DCM vs control,0.7550707370759806,0.6935715057771665,0.8056437298615166,612,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.11240172291811817,0.03668169114148496,0.18683846994350317,913,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.02874778951540646,-0.003060400484594792,0.060497865986389926,912,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.06535554313794481,6.61122921942026e-4,0.12950516928084072,918,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,all genes with a between-disease difference,DCM vs control,-0.01740298316514424,-0.06730690865535134,0.03258780034010076,903,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.02967651786096958,-0.024612089555542102,0.08379060550878883,924,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.053008167342716773,-4.7701989635786296e-4,0.10619094236809927,914,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.11632024050810597,0.053503856664495815,0.17821964203224364,901,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,all genes with a between-disease difference,DCM vs control,-0.11632024050810597,-0.1797901471899796,-0.051885867550013204,901,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.07991080111586246,0.03899426283016562,0.12055981306654869,896,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,all genes with a between-disease difference,DCM vs control,-0.07038182945086165,-0.19703078020508935,0.058577599705919886,889,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,all genes with a between-disease difference,DCM vs control,0.7181515856069509,0.6535792762325614,0.7723447841530491,889,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,HFpEF effect supported,DCM vs control,-0.03144095975645747,-0.21704007987374313,0.1563520289200197,331,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,HFpEF effect supported,DCM vs control,-0.03131549894188841,-0.14699648248862945,0.08521056981856459,328,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,HFpEF effect supported,DCM vs control,0.009501636180604258,-0.05947391611037596,0.07838688820313013,333,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,HFpEF effect supported,DCM vs control,-0.05899037465828803,-0.1560141013940964,0.039160805343301866,331,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,HFpEF effect supported,DCM vs control,0.06581707584659532,-0.02947476487131592,0.1599233437103724,334,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,HFpEF effect supported,DCM vs control,0.027454372108737628,-0.09267813012500946,0.14679904429610238,331,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,HFpEF effect supported,DCM vs control,0.34692248665986203,0.2252844829641683,0.4579115905385097,331,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,HFpEF effect supported,DCM vs control,-0.34692248665986203,-0.45685190643365126,-0.22655610089599187,331,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,HFpEF effect supported,DCM vs control,-0.02214587291743445,-0.11426959954759258,0.0703554740722716,326,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,HFpEF effect supported,DCM vs control,-0.22743191289443768,-0.3083434771146939,-0.14325326883403994,317,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,HFpEF effect supported,DCM vs control,0.5863829056001232,0.4866793834048914,0.6710062788837223,317,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,HFpEF effect supported,DCM vs control,0.09598713051584334,-0.04571239254313052,0.23390016509401412,419,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,HFpEF effect supported,DCM vs control,0.08882006792979737,0.017753808210668492,0.15899339975547247,418,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,HFpEF effect supported,DCM vs control,-0.014730329896752834,-0.08428816863312048,0.05497037189820952,424,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,HFpEF effect supported,DCM vs control,-0.012252260683933449,-0.08210024749420151,0.057715500330583244,412,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,HFpEF effect supported,DCM vs control,-0.01956908934924319,-0.07202426688718054,0.03299404164321143,426,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,HFpEF effect supported,DCM vs control,0.021565861840024927,-0.06800070026015315,0.1107875857472096,422,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,HFpEF effect supported,DCM vs control,0.0899261640188491,0.031355658010280694,0.14788119214094123,414,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,HFpEF effect supported,DCM vs control,-0.0899261640188491,-0.14820423796756974,-0.031025694774008534,414,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,HFpEF effect supported,DCM vs control,0.07451014660423093,-4.951855988140067e-4,0.148681810310461,413,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,HFpEF effect supported,DCM vs control,-0.2699264672170989,-0.3421623997891085,-0.1945187829903129,429,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,HFpEF effect supported,DCM vs control,0.5238218840029217,0.42291429750316706,0.6118975992690004,429,"human, resampled"
+HFD+L-NAME | GSE284354,all nuclei,changed in DCM only,DCM vs control,0.05264382605445924,-0.09115945739300091,0.1942964281821662,294,mouse cohort
+HFD+L-NAME | GSE180065,all nuclei,changed in DCM only,DCM vs control,-0.10483754941103125,-0.19467548784137267,-0.013255325619244276,292,mouse cohort
+HFD+L-NAME | GSE194151,all nuclei,changed in DCM only,DCM vs control,-0.021702399862438066,-0.06448498735823026,0.021159818978427416,291,mouse cohort
+db/db+Aldo | GSE284354,all nuclei,changed in DCM only,DCM vs control,-0.06457240961657496,-0.16367844513577678,0.035823982711235214,293,mouse cohort
+sensitivity | GSE194151 as deposited,all nuclei,changed in DCM only,DCM vs control,-0.11298443932083836,-0.21684618926551597,-0.006593456872787012,292,mouse sensitivity
+sensitivity | GSE194151 females only,all nuclei,changed in DCM only,DCM vs control,-0.11449538375294127,-0.1697341008322151,-0.058539469701952215,291,mouse sensitivity
+sensitivity | GSE236584 as deposited,all nuclei,changed in DCM only,DCM vs control,0.22829861129922713,0.11409355256577583,0.3365485174582644,290,mouse sensitivity
+sensitivity | GSE236584 reversed,all nuclei,changed in DCM only,DCM vs control,-0.22829861129922713,-0.3393344747439578,-0.11098823940467978,290,mouse sensitivity
+HFD+L-NAME | consensus of 3,all nuclei,changed in DCM only,DCM vs control,-0.09503916673910504,-0.1714506964856972,-0.01749104828050229,283,mouse consensus
+"Human bulk RNA, HFpEF",all nuclei,changed in DCM only,DCM vs control,0.19239552777643926,-0.009303615153643193,0.37905110015329785,280,"human, resampled"
+"Human bulk RNA, HFrEF",all nuclei,changed in DCM only,DCM vs control,0.8103184228160397,0.7653768353223634,0.8473956822724409,280,"human, resampled"
+HFD+L-NAME | GSE284354,cardiomyocytes,changed in DCM only,DCM vs control,0.12287571017759406,0.04041175704889576,0.20367706998751653,450,mouse cohort
+HFD+L-NAME | GSE180065,cardiomyocytes,changed in DCM only,DCM vs control,0.002030601044203771,-0.0531730501373132,0.05722187866647064,450,mouse cohort
+HFD+L-NAME | GSE194151,cardiomyocytes,changed in DCM only,DCM vs control,0.10150270039792289,0.01712300432302929,0.18444681195451587,452,mouse cohort
+db/db+Aldo | GSE284354,cardiomyocytes,changed in DCM only,DCM vs control,0.006268417197022018,-0.0587438948182658,0.07122778209313478,449,mouse cohort
+sensitivity | GSE194151 as deposited,cardiomyocytes,changed in DCM only,DCM vs control,0.06167853348752638,-0.013062224268266868,0.13573390808864164,456,mouse sensitivity
+sensitivity | GSE194151 females only,cardiomyocytes,changed in DCM only,DCM vs control,0.07706626248842084,-0.0028141509523418,0.1559694028369325,450,mouse sensitivity
+sensitivity | GSE236584 as deposited,cardiomyocytes,changed in DCM only,DCM vs control,0.11113392592570044,0.031084180646625586,0.1897670959464691,446,mouse sensitivity
+sensitivity | GSE236584 reversed,cardiomyocytes,changed in DCM only,DCM vs control,-0.11113392592570044,-0.19254476344597712,-0.028203699369601137,446,mouse sensitivity
+HFD+L-NAME | consensus of 3,cardiomyocytes,changed in DCM only,DCM vs control,0.09312292368759006,0.03412415372220612,0.151474897127986,441,mouse consensus
+"Human bulk RNA, HFpEF",cardiomyocytes,changed in DCM only,DCM vs control,0.05992998799369041,-0.12317943921227344,0.2390930614219924,423,"human, resampled"
+"Human bulk RNA, HFrEF",cardiomyocytes,changed in DCM only,DCM vs control,0.7983806085025754,0.7549889958217227,0.8348108619052836,423,"human, resampled"

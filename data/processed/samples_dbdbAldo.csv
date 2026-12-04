@@ -1,0 +1,16 @@
+sample,treatment,sex,group_std,sex_std
+006,HFpEF,F,HFpEF,Female
+007,HFpEF,F,HFpEF,Female
+961,HFpEF,M,HFpEF,Male
+962,HFpEF,M,HFpEF,Male
+980,Control,M,Control,Male
+981,Control,M,Control,Male
+985,Control,F,Control,Female
+986,Control,F,Control,Female
+2612,HFpEF,M,HFpEF,Male
+2613,HFpEF,M,HFpEF,Male
+2615,HFpEF,F,HFpEF,Female
+2618,HFpEF,F,HFpEF,Female
+2621,Control,M,Control,Male
+2623,Control,F,Control,Female
+2624,Control,F,Control,Female

@@ -1,0 +1,12 @@
+kind,name,animals,strata,df,effect_variance
+cohort,GSE284354,8,4,4,0.09438333103765056
+cohort,GSE180065,15,2,13,0.3544964490152402
+cohort,GSE194151 unflagged,18,4,14,0.009098356963093496
+cohort,GSE194151 as deposited,30,4,26,0.022341802381164063
+cohort,GSE194151 females only,14,2,12,0.009047155793979363
+cohort,GSE236584,12,2,10,0.008656691682856101
+consensus,primary: 3 label-resolved cohorts,NA,NA,17.625966459934055,NA
+consensus,sensitivity: GSE194151 as deposited,NA,NA,18.639282722990238,NA
+consensus,sensitivity: GSE194151 females only,NA,NA,17.620680959008197,NA
+consensus,"sensitivity: 4 cohorts, GSE236584 as deposited",NA,NA,18.287078866479668,NA
+consensus,"sensitivity: 4 cohorts, GSE236584 reversed",NA,NA,18.287078866479668,NA

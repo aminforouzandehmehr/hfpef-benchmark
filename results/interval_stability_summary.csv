@@ -1,0 +1,7 @@
+what,statistics,exclude_zero_reported,exclude_zero_plain_t,same_under_both
+primary benchmark,12,11,11,12
+other models,16,12,13,15
+benchmark sensitivity sets,40,12,13,39
+cross-species rungs,31,21,24,28
+mouse vs human reference,200,67,77,190
+HFpEF vs DCM axis,66,37,40,63

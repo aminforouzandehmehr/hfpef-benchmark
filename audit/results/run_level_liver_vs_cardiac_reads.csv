@@ -1,0 +1,29 @@
+library,diet,group,run,run_order,reads_examined_mate1,pct_reads_matching_liver_targets,pct_reads_matching_cardiac_targets,pct_reads_Alb,pct_reads_Myh6
+YF2,control,female,SRR17691661,first run,60000,0.052,7.073,0.0,2.202
+YF2,control,female,SRR17691662,second run,60000,0.053,6.892,0.0,2.143
+Y1,control,flagged male,SRR17691675,first run,60000,13.09,0.102,6.28,0.0
+Y1,control,flagged male,SRR17691676,second run,60000,0.078,6.272,0.017,2.08
+Y10,HFD+L-NAME,flagged male,SRR17691703,first run,60000,12.78,0.088,5.485,0.0
+Y10,HFD+L-NAME,flagged male,SRR17691704,second run,60000,0.057,5.477,0.0,1.777
+Y11,HFD+L-NAME,flagged male,SRR17691705,first run,60000,12.697,0.085,5.322,0.0
+Y11,HFD+L-NAME,flagged male,SRR17691706,second run,60000,0.03,5.673,0.0,1.838
+Y12,HFD+L-NAME,flagged male,SRR17691707,first run,60000,12.357,0.072,5.082,0.0
+Y12,HFD+L-NAME,flagged male,SRR17691708,second run,60000,0.053,5.79,0.0,1.795
+Y13,HFD+L-NAME,flagged male,SRR17691709,first run,90875,12.47,0.091,5.356,0.0
+Y13,HFD+L-NAME,flagged male,SRR17691710,second run,200000,0.044,5.654,0.0,1.831
+Y14,HFD+L-NAME,flagged male,SRR17691711,first run,200000,12.389,0.099,5.844,0.0
+Y14,HFD+L-NAME,flagged male,SRR17691712,second run,200000,0.064,5.718,0.0,1.752
+Y16,HFD+L-NAME,flagged male,SRR17691713,first run,60000,12.958,0.07,5.762,0.0
+Y16,HFD+L-NAME,flagged male,SRR17691714,second run,60000,0.06,5.385,0.0,1.647
+Y2,control,flagged male,SRR17691677,first run,60000,14.285,0.113,6.838,0.0
+Y2,control,flagged male,SRR17691678,second run,60000,0.068,6.18,0.0,1.947
+Y3,control,flagged male,SRR17691679,first run,60000,14.047,0.11,7.187,0.0
+Y3,control,flagged male,SRR17691680,second run,60000,0.055,6.547,0.0,1.967
+Y4,control,flagged male,SRR17691681,first run,60000,13.517,0.117,7.073,0.0
+Y4,control,flagged male,SRR17691682,second run,60000,0.058,6.238,0.0,1.972
+Y5,control,flagged male,SRR17691683,first run,60000,14.775,0.135,8.24,0.0
+Y5,control,flagged male,SRR17691684,second run,60000,0.058,6.66,0.0,2.183
+Y6,control,flagged male,SRR17691685,first run,200000,15.246,0.116,8.314,0.001
+Y6,control,flagged male,SRR17691686,second run,200000,0.053,6.572,0.0,2.128
+Y47,HFD+L-NAME,unflagged male,SRR17691715,only run,60000,0.06,5.017,0.0,1.483
+Y7,control,unflagged male,SRR17691687,only run,60000,0.055,6.168,0.0,1.815

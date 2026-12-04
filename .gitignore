@@ -1,0 +1,10 @@
+data/external/*
+!data/external/MGI_Gene_Model_Coord.rpt
+logs/
+.DS_Store
+.Rhistory
+Rplots.pdf
+*.RData
+results/*.rds
+results/*_parts/
+results/interval_calibration_replicates.csv

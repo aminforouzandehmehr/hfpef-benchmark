@@ -1,0 +1,3 @@
+flagged male    n=12 runs/library=[2] counts / all-run read pairs: median 0.869 (range 0.862 to 0.880) | counts / second-run read pairs only: median 1.770
+unflagged male  n= 4 runs/library=[1] counts / all-run read pairs: median 0.865 (range 0.859 to 0.875)
+female          n=14 runs/library=[2] counts / all-run read pairs: median 0.888 (range 0.878 to 0.893)

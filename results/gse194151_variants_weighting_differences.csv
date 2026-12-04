@@ -1,0 +1,401 @@
+comparison,background,program,difference,lo,hi
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,ADIPOGENESIS,0.06442336703169682,-0.046819846054998046,0.1756665801183917
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,ALLOGRAFT_REJECTION,0.010874740576858222,-0.08249459097809284,0.10424407213180928
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,ANDROGEN_RESPONSE,-0.0027896375460161327,-0.06878173127190018,0.06320245617986792
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,ANGIOGENESIS,0.17780589860980966,0.019346102457510145,0.3362656947621092
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,APICAL_JUNCTION,0.07091140575930921,-0.01740489628864092,0.15922770780725934
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,APICAL_SURFACE,0.019814333638801696,-0.06414883908556547,0.10377750636316886
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,APOPTOSIS,0.09625231014784941,-0.010817810477132192,0.20332243077283102
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,BILE_ACID_METABOLISM,0.04407314993938005,-0.048095075040912885,0.13624137491967298
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,CHOLESTEROL_HOMEOSTASIS,0.04932768074939742,-0.0699354136858211,0.16859077518461593
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,COAGULATION,0.12977897126766336,0.033364790753151755,0.22619315178217497
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,COMPLEMENT,0.07191557291751793,-0.009095147189429248,0.15292629302446512
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,DNA_REPAIR,-0.008402293471091116,-0.12672608684804104,0.10992149990585882
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,E2F_TARGETS,0.005962328788119975,-0.06644660701855262,0.07837126459479257
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,EPITHELIAL_MESENCHYMAL_TRANSITION,0.24494889584139024,0.1070419010885329,0.38285589059424757
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,ESTROGEN_RESPONSE_EARLY,0.03424973802171882,-0.04672494161813552,0.11522441766157317
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,ESTROGEN_RESPONSE_LATE,0.03697099577724594,-0.05189398239957961,0.12583597395407148
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,FATTY_ACID_METABOLISM,0.03256786640518061,-0.042897764584828316,0.10803349739518954
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,G2M_CHECKPOINT,-0.015479109362068977,-0.07149351882650548,0.04053530010236753
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,GLYCOLYSIS,0.07419653730700748,-0.011085451980540867,0.15947852659455583
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,HEDGEHOG_SIGNALING,-0.02972774713540227,-0.11565946450166635,0.05620397023086181
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,HEME_METABOLISM,0.08510465972932846,-0.01065862778293332,0.18086794724159022
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,HYPOXIA,0.08533663339136766,0.006155253859191634,0.16451801292354368
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,IL2_STAT5_SIGNALING,0.046301256494521104,-0.03167072922705082,0.12427324221609302
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,IL6_JAK_STAT3_SIGNALING,0.0888823209223395,-0.023526020919547502,0.2012906627642265
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,INFLAMMATORY_RESPONSE,0.05529038810486009,-0.023527138756533686,0.13410791496625385
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,INTERFERON_ALPHA_RESPONSE,0.022550698657783252,-0.15426091408202178,0.19936231139758828
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,INTERFERON_GAMMA_RESPONSE,0.02879572767709382,-0.11647942422580879,0.17407087957999642
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,KRAS_SIGNALING_DN,0.029185221339885103,-0.011086912348175333,0.06945735502794553
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,KRAS_SIGNALING_UP,0.04073167518687071,-0.05032542166483034,0.13178877203857176
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,MITOTIC_SPINDLE,-0.018662434186203614,-0.10289363801029767,0.06556876963789045
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,MTORC1_SIGNALING,0.01294912210214727,-0.07562723575333244,0.10152547995762698
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,MYC_TARGETS_V1,-0.024576469535036005,-0.15461882015350203,0.10546588108343002
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,MYC_TARGETS_V2,0.003907766153286363,-0.0842463044388998,0.09206183674547253
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,MYOGENESIS,0.12038737166838875,0.04936677773895813,0.19140796559781936
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,NOTCH_SIGNALING,0.00587243064839571,-0.10047260384153221,0.11221746513832363
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,OXIDATIVE_PHOSPHORYLATION,0.047157884096028835,-0.14646785581040106,0.24078362400245873
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,P53_PATHWAY,0.02064694058804284,-0.051346561837587484,0.09264044301367316
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,PANCREAS_BETA_CELLS,5.064220648165474e-6,-0.07307847019536486,0.07308859863666119
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,PEROXISOME,0.02105939363470055,-0.0926334529440007,0.13475224021340182
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,PI3K_AKT_MTOR_SIGNALING,0.0029549631527588938,-0.05214450674210322,0.05805443304762101
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,PROTEIN_SECRETION,0.01973954279994805,-0.09131431892785573,0.13079340452775184
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,REACTIVE_OXYGEN_SPECIES_PATHWAY,0.131110646599777,-0.006784502651874497,0.2690057958514285
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,SPERMATOGENESIS,0.009769449311864409,-0.02961158015434047,0.04915047877806929
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,TGF_BETA_SIGNALING,0.027408398613550267,-0.09160328829923649,0.146420085526337
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,TNFA_SIGNALING_VIA_NFKB,8.870596279603182e-4,-0.08647251642641379,0.08824663568233443
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,UNFOLDED_PROTEIN_RESPONSE,0.029687063425537952,-0.062706251584219,0.1220803784352949
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,UV_RESPONSE_DN,0.09007051710094727,-0.0012934777256210506,0.18143451192751558
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,UV_RESPONSE_UP,0.05358309299745467,-0.02066098975859551,0.12782717575350486
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,WNT_BETA_CATENIN_SIGNALING,-0.03044307248938194,-0.12194819352145618,0.0610620485426923
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",own,XENOBIOTIC_METABOLISM,0.07767570838281301,0.007611472336180952,0.14773994442944507
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,ADIPOGENESIS,0.05695340520014758,-0.028369335013125732,0.14227614541342087
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,ALLOGRAFT_REJECTION,0.003652139373535146,-0.08059725695305538,0.08790153570012567
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,ANDROGEN_RESPONSE,-0.006253766731096011,-0.053129245633633665,0.04062171217144164
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,ANGIOGENESIS,0.17507996326440134,0.05406572412300688,0.2960942024057958
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,APICAL_JUNCTION,0.06789280715253243,-0.0013141457238186327,0.1370997600288835
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,APICAL_SURFACE,0.013243527911746655,-0.05374352590429583,0.08023058172778914
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,APOPTOSIS,0.07962513393875659,0.0051218686995511825,0.154128399177962
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,BILE_ACID_METABOLISM,0.036344751395820385,-0.03881663962938724,0.111506142421028
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,CHOLESTEROL_HOMEOSTASIS,0.031712412453078764,-0.06507763812181376,0.1285024630279713
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,COAGULATION,0.13379243947539665,0.05332338915248212,0.21426148979831117
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,COMPLEMENT,0.06944614501909085,0.011449279251733141,0.12744301078644857
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,DNA_REPAIR,-0.007913970520629365,-0.08841822144618677,0.07259028040492804
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,E2F_TARGETS,-0.008335862758985124,-0.05743085917028275,0.0407591336523125
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,EPITHELIAL_MESENCHYMAL_TRANSITION,0.22608763318913216,0.1208850643824283,0.33129020199583603
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,ESTROGEN_RESPONSE_EARLY,0.02373580444144796,-0.0399689695715075,0.08744057845440342
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,ESTROGEN_RESPONSE_LATE,0.036097153329961884,-0.03248387909261116,0.10467818575253493
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,FATTY_ACID_METABOLISM,0.02935833101012908,-0.03716831895155037,0.09588498097180853
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,G2M_CHECKPOINT,-0.02811643026611743,-0.06343091994838351,0.007198059416148657
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,GLYCOLYSIS,0.06432686215314654,0.0034329044789309787,0.1252208198273621
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,HEDGEHOG_SIGNALING,-0.04821280133000827,-0.12334980266659697,0.026924200006580426
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,HEME_METABOLISM,0.07569182175644473,0.012301222339910281,0.1390824211729792
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,HYPOXIA,0.06960412198297261,0.011519187701632766,0.12768905626431246
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,IL2_STAT5_SIGNALING,0.03534824431366257,-0.014347162636806722,0.08504365126413185
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,IL6_JAK_STAT3_SIGNALING,0.08123625865988959,-0.009722889654624048,0.17219540697440322
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,INFLAMMATORY_RESPONSE,0.043554308834961475,-0.018081207636953388,0.10518982530687634
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,INTERFERON_ALPHA_RESPONSE,0.014037493090779396,-0.13964009738214375,0.16771508356370254
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,INTERFERON_GAMMA_RESPONSE,0.0201848167009544,-0.10286491253978418,0.143234545941693
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,KRAS_SIGNALING_DN,0.03116289998394528,-0.01657530273178471,0.07890110269967526
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,KRAS_SIGNALING_UP,0.03010488418591195,-0.040160551318171964,0.10037031968999587
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,MITOTIC_SPINDLE,-0.02790389211730293,-0.0797635133085001,0.023955729073894226
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,MTORC1_SIGNALING,3.925744093981054e-4,-0.0611030837448806,0.06188823256367681
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,MYC_TARGETS_V1,-0.028280829734643187,-0.12608484560999914,0.06952318614071276
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,MYC_TARGETS_V2,-0.0014173709715415983,-0.07174311576638334,0.06890837382330015
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,MYOGENESIS,0.09862851621203184,0.04092338405739665,0.15633364836666702
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,NOTCH_SIGNALING,-0.03344486387554335,-0.09777233373007148,0.030882605978984776
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,OXIDATIVE_PHOSPHORYLATION,0.04760351856873102,-0.11881036468407405,0.21401740182153609
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,P53_PATHWAY,0.014804204410192257,-0.03329307787679559,0.0629014866971801
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,PANCREAS_BETA_CELLS,-0.00965990916140469,-0.08166853426723508,0.0623487159444257
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,PEROXISOME,0.010603398813431975,-0.08689414486335705,0.108100942490221
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,PI3K_AKT_MTOR_SIGNALING,-0.002619458090830862,-0.034293546211604346,0.029054630029942623
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,PROTEIN_SECRETION,0.016945563383197526,-0.06158370179891495,0.09547482856531
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,REACTIVE_OXYGEN_SPECIES_PATHWAY,0.12515944761799136,0.022087512804324957,0.22823138243165775
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,SPERMATOGENESIS,2.634979723254993e-4,-0.04755359848745307,0.04808059443210407
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,TGF_BETA_SIGNALING,0.017136692864848202,-0.07367853598245211,0.10795192171214851
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,TNFA_SIGNALING_VIA_NFKB,-0.011079967548117242,-0.08239997757064174,0.06024004247440726
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,UNFOLDED_PROTEIN_RESPONSE,0.015210720152014523,-0.052374330256894475,0.08279577056092352
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,UV_RESPONSE_DN,0.07006964935154048,0.005511132781292685,0.13462816592178828
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,UV_RESPONSE_UP,0.04937874588267377,0.0031870267933908555,0.09557046497195668
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,WNT_BETA_CATENIN_SIGNALING,-0.06556904484727544,-0.1311059429559439,-3.2146738606950165e-5
+"unflagged, animal-weighted minus unflagged, equal weights (primary)",three mouse cohorts,XENOBIOTIC_METABOLISM,0.07950001343524582,0.03312631341555702,0.12587371345493462
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",ADIPOGENESIS,0.04859689184368765,-0.01188042808341308,0.10907421177078838
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",ALLOGRAFT_REJECTION,0.047202362752070126,-0.030839027131849578,0.12524375263598983
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",ANDROGEN_RESPONSE,-0.009793019085614252,-0.051634851035052796,0.03204881286382429
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",ANGIOGENESIS,0.25082624468580694,0.14318739465742464,0.35846509471418925
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",APICAL_JUNCTION,0.07552311771584597,0.025287204385565004,0.12575903104612693
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",APICAL_SURFACE,0.01557901290468644,-0.06731488923397588,0.09847291504334876
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",APOPTOSIS,0.09100550268783913,0.032721786479927545,0.14928921889575072
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",BILE_ACID_METABOLISM,0.06236838410781975,-0.012983479035953302,0.13772024725159282
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",CHOLESTEROL_HOMEOSTASIS,0.03568721147260723,-0.05564074336739891,0.12701516631261336
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",COAGULATION,0.16341348068498607,0.08993959856204357,0.23688736280792855
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",COMPLEMENT,0.09187642818440944,0.028450879685248287,0.1553019766835706
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",DNA_REPAIR,0.005726723507757492,-0.042359296455756354,0.05381274347127134
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",E2F_TARGETS,-0.04204001544190861,-0.07548767280357997,-0.008592358080237242
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",EPITHELIAL_MESENCHYMAL_TRANSITION,0.23936967381722019,0.15747310497775216,0.32126624265668824
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",ESTROGEN_RESPONSE_EARLY,0.0197693877147882,-0.026563791151264872,0.06610256658084127
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",ESTROGEN_RESPONSE_LATE,0.03475262229874576,-0.024950392173198437,0.09445563677068997
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",FATTY_ACID_METABOLISM,0.007455095981421023,-0.055946842648288794,0.07085703461113084
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",G2M_CHECKPOINT,-0.07929870168676145,-0.1083434928090932,-0.05025391056442971
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",GLYCOLYSIS,0.05375195911279973,0.014370177244656182,0.09313374098094328
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",HEDGEHOG_SIGNALING,-0.08932391541087181,-0.154808070066348,-0.023839760755395636
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",HEME_METABOLISM,0.07343403347979938,0.03653771336264771,0.11033035359695104
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",HYPOXIA,0.041023022580571444,-0.005272195028396799,0.08731824018953968
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",IL2_STAT5_SIGNALING,0.03421966805021692,-0.00550814791151788,0.07394748401195173
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",IL6_JAK_STAT3_SIGNALING,0.08570745522086143,0.01604600586942788,0.15536890457229496
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",INFLAMMATORY_RESPONSE,0.06045459089545857,0.0040048605323145525,0.11690432125860259
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",INTERFERON_ALPHA_RESPONSE,0.01916568400741192,-0.12234117420230431,0.16067254221712815
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",INTERFERON_GAMMA_RESPONSE,0.013118107078403662,-0.0946895288098155,0.12092574296662283
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",KRAS_SIGNALING_DN,0.03741101826060045,-0.021321707325619943,0.09614374384682084
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",KRAS_SIGNALING_UP,0.0070345250144452365,-0.06634832707219131,0.08041737710108178
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",MITOTIC_SPINDLE,-0.044421988204564666,-0.074834522508932,-0.014009453900197342
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",MTORC1_SIGNALING,-0.004029122197402146,-0.04604167711715398,0.037983432722349685
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",MYC_TARGETS_V1,-0.046650147486914983,-0.10667266440546178,0.013372369431631802
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",MYC_TARGETS_V2,0.005916219972205594,-0.06386373242500054,0.07569617236941173
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",MYOGENESIS,0.07822009633436466,0.021674107791995467,0.13476608487673386
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",NOTCH_SIGNALING,-0.05052213040525233,-0.09163550330938021,-0.009408757501124451
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",OXIDATIVE_PHOSPHORYLATION,0.04357484989003124,-0.10251188151312948,0.18966158129319197
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",P53_PATHWAY,0.008278566782833341,-0.015470219987621173,0.032027353553287854
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",PANCREAS_BETA_CELLS,0.017635020503183885,-0.07762871569122907,0.11289875669759684
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",PEROXISOME,0.0310100967013478,-0.05120402612411798,0.11322421952681358
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",PI3K_AKT_MTOR_SIGNALING,-0.019231423144743243,-0.04073837852677905,0.0022755322372925643
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",PROTEIN_SECRETION,0.0110467297044613,-0.02949017638755816,0.05158363579648076
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",REACTIVE_OXYGEN_SPECIES_PATHWAY,0.12057219357397853,0.05325254428576638,0.18789184286219068
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",SPERMATOGENESIS,-0.030233987555465802,-0.0898294717205567,0.0293614966096251
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",TGF_BETA_SIGNALING,0.012582656412113202,-0.06846444632204832,0.09362975914627472
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",TNFA_SIGNALING_VIA_NFKB,-0.001107626352741864,-0.0762589527339212,0.07404370002843748
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",UNFOLDED_PROTEIN_RESPONSE,-0.01518785876072748,-0.0643906427760404,0.03401492525458544
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",UV_RESPONSE_DN,0.030866687583105623,-0.024336087788013133,0.08606946295422438
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",UV_RESPONSE_UP,0.07295918498076992,0.03334771678241167,0.11257065317912818
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",WNT_BETA_CATENIN_SIGNALING,-0.1090839278636544,-0.15480761085287004,-0.06336024487443874
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, all nuclei",XENOBIOTIC_METABOLISM,0.06871069290488085,0.03751606573000509,0.09990532007975661
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",ADIPOGENESIS,0.045580826563224264,-0.016641628959717138,0.10780328208616566
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",ALLOGRAFT_REJECTION,0.0021546608235185616,-0.045437180685321696,0.04974650233235882
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",ANDROGEN_RESPONSE,0.0023716295801101683,-0.044019370389097125,0.04876262954931746
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",ANGIOGENESIS,0.0878362573099416,-0.0021969591496453084,0.1778694737695285
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",APICAL_JUNCTION,0.05727571085178362,0.018404120808620805,0.09614730089494644
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",APICAL_SURFACE,0.025302577684703342,-0.045341674847843266,0.09594683021724995
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",APOPTOSIS,0.051943181285453166,9.687616213218536e-4,0.10291760094958448
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",BILE_ACID_METABOLISM,0.07432517263025717,0.00622159068864761,0.14242875457186674
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",CHOLESTEROL_HOMEOSTASIS,0.06103115967936945,-0.03766754285212348,0.15972986221086238
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",COAGULATION,0.07422804841251196,0.02011877997697232,0.1283373168480516
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",COMPLEMENT,0.047867679496244264,-9.170385928811073e-4,0.09665239758536964
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",DNA_REPAIR,0.027254922172971874,-0.02013774662657053,0.07464759097251428
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",E2F_TARGETS,-0.028251263259711723,-0.05826190193315793,0.0017593754137344812
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",EPITHELIAL_MESENCHYMAL_TRANSITION,0.14631613059814308,0.07498219880771989,0.21765006238856627
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",ESTROGEN_RESPONSE_EARLY,0.02742029856663719,-0.025766982072101305,0.08060757920537569
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",ESTROGEN_RESPONSE_LATE,0.040601326198954846,-0.011566114921720633,0.09276876731963032
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",FATTY_ACID_METABOLISM,0.0130627906683205,-0.05189783354290657,0.07802341487954757
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",G2M_CHECKPOINT,-0.07045594032124036,-0.10391506835745942,-0.03699681228502131
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",GLYCOLYSIS,0.06569130808440016,0.016166355853349593,0.11521626031545072
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",HEDGEHOG_SIGNALING,-0.08781293869911089,-0.15774950470857835,-0.01787637268964344
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",HEME_METABOLISM,0.09105309224430536,0.047573679626415524,0.1345325048621952
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",HYPOXIA,0.03944565555901591,-0.005365544907850989,0.08425685602588281
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",IL2_STAT5_SIGNALING,0.0031048569199820797,-0.046683367808621895,0.052893081648586054
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",IL6_JAK_STAT3_SIGNALING,0.06348706139021876,-0.0015216369138389418,0.12849575969427646
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",INFLAMMATORY_RESPONSE,0.056246323529411724,0.0063170629359296515,0.1061755841228938
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",INTERFERON_ALPHA_RESPONSE,0.04136632357707226,-0.06028680286942084,0.14301945002356536
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",INTERFERON_GAMMA_RESPONSE,0.011735972042250964,-0.07832720924043031,0.10179915332493224
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",KRAS_SIGNALING_DN,0.0584056157614572,-0.005610922330464965,0.12242215385337936
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",KRAS_SIGNALING_UP,-0.07063183649971227,-0.12157499940670291,-0.01968867359272164
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",MITOTIC_SPINDLE,-0.02852284956328055,-0.06002843630279392,0.002982737176232819
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",MTORC1_SIGNALING,-0.01807883766031837,-0.059430087236694976,0.023272411916058236
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",MYC_TARGETS_V1,-0.035599580487065685,-0.09794426187874808,0.02674510090461671
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",MYC_TARGETS_V2,0.02312206572769948,-0.051443143087509,0.09768727454290796
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",MYOGENESIS,0.053262752558323134,0.0021857592506630205,0.10433974586598324
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",NOTCH_SIGNALING,-0.028096315365213176,-0.08481351362014794,0.02862088288972159
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",OXIDATIVE_PHOSPHORYLATION,0.058606726485624594,-0.08975564419778168,0.20696909716903086
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",P53_PATHWAY,4.2402754120618447e-4,-0.02465764128389669,0.025505696366309057
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",PANCREAS_BETA_CELLS,NA,NA,NA
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",PEROXISOME,0.02759338400252498,-0.05171491379375756,0.10690168179880752
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",PI3K_AKT_MTOR_SIGNALING,-0.029154561170092297,-0.06039155902994886,0.002082436689764263
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",PROTEIN_SECRETION,0.019364892183288407,-0.02480412486342961,0.06353390923000643
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",REACTIVE_OXYGEN_SPECIES_PATHWAY,0.11340394983591184,0.04159836031522765,0.18520953935659604
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",SPERMATOGENESIS,-0.030487008747878352,-0.09221049891889951,0.031236481423142802
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",TGF_BETA_SIGNALING,-0.017739679675163655,-0.10650909390003026,0.07102973454970295
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",TNFA_SIGNALING_VIA_NFKB,-0.01902917834464879,-0.07062702201289775,0.032568665323600164
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",UNFOLDED_PROTEIN_RESPONSE,-0.022940360001536098,-0.06739211243501159,0.02151139243193939
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",UV_RESPONSE_DN,-0.008408346972176739,-0.065879139198114,0.04906244525376053
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",UV_RESPONSE_UP,0.08594171159029651,0.0492932321426886,0.12259019103790442
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",WNT_BETA_CATENIN_SIGNALING,-0.1047894480782745,-0.15338346348401588,-0.05619543267253313
+"unflagged, animal-weighted minus unflagged, equal weights (primary)","mouse and human, cardiomyocyte",XENOBIOTIC_METABOLISM,0.08197061790075089,0.049486307358467985,0.11445492844303379
+"all 30, animal-weighted minus all 30, equal weights",own,ADIPOGENESIS,0.004107718167810637,-0.01208122952336843,0.020296665858989704
+"all 30, animal-weighted minus all 30, equal weights",own,ALLOGRAFT_REJECTION,-0.007435514071586602,-0.022182881408318485,0.007311853265145279
+"all 30, animal-weighted minus all 30, equal weights",own,ANDROGEN_RESPONSE,0.0017992626751694996,-0.012540430486203043,0.01613895583654204
+"all 30, animal-weighted minus all 30, equal weights",own,ANGIOGENESIS,-0.017513972896409102,-0.052125439194937506,0.0170974934021193
+"all 30, animal-weighted minus all 30, equal weights",own,APICAL_JUNCTION,-0.010724072388372918,-0.02419073780990119,0.0027425930331553532
+"all 30, animal-weighted minus all 30, equal weights",own,APICAL_SURFACE,-0.001456870081468109,-0.019427489180289532,0.016513749017353314
+"all 30, animal-weighted minus all 30, equal weights",own,APOPTOSIS,-0.01626423186398951,-0.03325805178004704,7.295880520680233e-4
+"all 30, animal-weighted minus all 30, equal weights",own,BILE_ACID_METABOLISM,0.010783588340406602,-0.010673416845849677,0.03224059352666288
+"all 30, animal-weighted minus all 30, equal weights",own,CHOLESTEROL_HOMEOSTASIS,-0.008242600828093805,-0.033769324039921764,0.017284122383734158
+"all 30, animal-weighted minus all 30, equal weights",own,COAGULATION,-0.011402600006683805,-0.02344719702008482,6.419970067172102e-4
+"all 30, animal-weighted minus all 30, equal weights",own,COMPLEMENT,-0.011820887604883534,-0.024587109115561563,9.453339057944946e-4
+"all 30, animal-weighted minus all 30, equal weights",own,DNA_REPAIR,0.0022692196635083484,-0.013573421812539514,0.01811186113955621
+"all 30, animal-weighted minus all 30, equal weights",own,E2F_TARGETS,-0.006426446342425174,-0.01884482753419687,0.005991934849346521
+"all 30, animal-weighted minus all 30, equal weights",own,EPITHELIAL_MESENCHYMAL_TRANSITION,-0.022240226796604645,-0.05185664148212091,0.007376187888911617
+"all 30, animal-weighted minus all 30, equal weights",own,ESTROGEN_RESPONSE_EARLY,-0.004337928630190668,-0.015504447419893036,0.0068285901595117
+"all 30, animal-weighted minus all 30, equal weights",own,ESTROGEN_RESPONSE_LATE,-0.004740349795823939,-0.014364293786911975,0.004883594195264096
+"all 30, animal-weighted minus all 30, equal weights",own,FATTY_ACID_METABOLISM,0.010629843162449637,-0.005230659651386908,0.026490345976286182
+"all 30, animal-weighted minus all 30, equal weights",own,G2M_CHECKPOINT,-0.009129273762263801,-0.020601505193047216,0.002342957668519616
+"all 30, animal-weighted minus all 30, equal weights",own,GLYCOLYSIS,-0.004940779131842321,-0.017826091835866358,0.007944533572181714
+"all 30, animal-weighted minus all 30, equal weights",own,HEDGEHOG_SIGNALING,0.0018821938085393786,-0.014144095826975508,0.017908483444054265
+"all 30, animal-weighted minus all 30, equal weights",own,HEME_METABOLISM,-0.007436624171962447,-0.020631697132757705,0.005758448788832809
+"all 30, animal-weighted minus all 30, equal weights",own,HYPOXIA,-0.009655639257402315,-0.02313667816629569,0.003825399651491059
+"all 30, animal-weighted minus all 30, equal weights",own,IL2_STAT5_SIGNALING,-0.007821668145242877,-0.02037730127171912,0.004733964981233367
+"all 30, animal-weighted minus all 30, equal weights",own,IL6_JAK_STAT3_SIGNALING,-0.015483662865711234,-0.030957943309459876,-9.382421962590357e-6
+"all 30, animal-weighted minus all 30, equal weights",own,INFLAMMATORY_RESPONSE,-0.01028451762070337,-0.02126871540379829,6.996801623915493e-4
+"all 30, animal-weighted minus all 30, equal weights",own,INTERFERON_ALPHA_RESPONSE,-0.00471036780948908,-0.03498680167817503,0.02556606605919687
+"all 30, animal-weighted minus all 30, equal weights",own,INTERFERON_GAMMA_RESPONSE,-0.007707734011684453,-0.03169539761174903,0.01627992958838012
+"all 30, animal-weighted minus all 30, equal weights",own,KRAS_SIGNALING_DN,-0.004706466256776287,-0.012053225191238196,0.002640292677685621
+"all 30, animal-weighted minus all 30, equal weights",own,KRAS_SIGNALING_UP,-0.006446934568630325,-0.019441636305926477,0.006547767168665826
+"all 30, animal-weighted minus all 30, equal weights",own,MITOTIC_SPINDLE,-0.005278127966879875,-0.019770522847944033,0.009214266914184283
+"all 30, animal-weighted minus all 30, equal weights",own,MTORC1_SIGNALING,-0.004599343781885312,-0.02095980998363169,0.011761122419861065
+"all 30, animal-weighted minus all 30, equal weights",own,MYC_TARGETS_V1,0.0031456994519815096,-0.015098030029865768,0.021389428933828787
+"all 30, animal-weighted minus all 30, equal weights",own,MYC_TARGETS_V2,0.0014061436108181447,-0.013278557957092102,0.016090845178728393
+"all 30, animal-weighted minus all 30, equal weights",own,MYOGENESIS,-0.019614762308344247,-0.043875106006744935,0.004645581390056438
+"all 30, animal-weighted minus all 30, equal weights",own,NOTCH_SIGNALING,-9.234096302533912e-4,-0.021799450985294976,0.019952631724788193
+"all 30, animal-weighted minus all 30, equal weights",own,OXIDATIVE_PHOSPHORYLATION,0.008137290480022208,-0.020257237980272715,0.03653181894031713
+"all 30, animal-weighted minus all 30, equal weights",own,P53_PATHWAY,-0.003698775116340647,-0.014982821367580263,0.00758527113489897
+"all 30, animal-weighted minus all 30, equal weights",own,PANCREAS_BETA_CELLS,-0.0017900063840112779,-0.01121250361967399,0.007632490851651434
+"all 30, animal-weighted minus all 30, equal weights",own,PEROXISOME,0.014233836938592703,-0.005341344529918111,0.033809018407103514
+"all 30, animal-weighted minus all 30, equal weights",own,PI3K_AKT_MTOR_SIGNALING,-0.005515496798650377,-0.016456292914331358,0.005425299317030603
+"all 30, animal-weighted minus all 30, equal weights",own,PROTEIN_SECRETION,0.002375620207715312,-0.016766273835918097,0.02151751425134872
+"all 30, animal-weighted minus all 30, equal weights",own,REACTIVE_OXYGEN_SPECIES_PATHWAY,-0.014129324652112807,-0.03730743345857541,0.009048784154349794
+"all 30, animal-weighted minus all 30, equal weights",own,SPERMATOGENESIS,-0.0051676325109022425,-0.011285867900154564,9.506028783500776e-4
+"all 30, animal-weighted minus all 30, equal weights",own,TGF_BETA_SIGNALING,-0.007287090952429631,-0.03180034820027337,0.017226166295414107
+"all 30, animal-weighted minus all 30, equal weights",own,TNFA_SIGNALING_VIA_NFKB,-0.005489522422389648,-0.01669894873846843,0.005719903893689135
+"all 30, animal-weighted minus all 30, equal weights",own,UNFOLDED_PROTEIN_RESPONSE,-0.005575941741411072,-0.02301348218626774,0.011861598703445594
+"all 30, animal-weighted minus all 30, equal weights",own,UV_RESPONSE_DN,-0.009013627157005932,-0.029508448943069296,0.011481194629057431
+"all 30, animal-weighted minus all 30, equal weights",own,UV_RESPONSE_UP,-0.009287265861383176,-0.02123433371574948,0.0026598019929831313
+"all 30, animal-weighted minus all 30, equal weights",own,WNT_BETA_CATENIN_SIGNALING,-3.117957245695191e-4,-0.015226861311750038,0.014603269862611
+"all 30, animal-weighted minus all 30, equal weights",own,XENOBIOTIC_METABOLISM,-2.8676596473209415e-4,-0.015670897080454674,0.015097365150990487
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,ADIPOGENESIS,0.004605644838294065,-0.007616602162714236,0.016827891839302368
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,ALLOGRAFT_REJECTION,-0.007169300623039998,-0.01992607005083398,0.005587468804753984
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,ANDROGEN_RESPONSE,0.0018727250646657367,-0.010027230936022462,0.013772681065353936
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,ANGIOGENESIS,-0.015333945593311693,-0.044560364425756005,0.013892473239132622
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,APICAL_JUNCTION,-0.009017371149407039,-0.018545487154780112,5.107448559660364e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,APICAL_SURFACE,-0.0027800875880037434,-0.01504593894657881,0.009485763770571323
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,APOPTOSIS,-0.013175971334104197,-0.024308030403922962,-0.0020439122642854322
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,BILE_ACID_METABOLISM,0.010478153166301185,-0.009810388677114562,0.030766695009716932
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,CHOLESTEROL_HOMEOSTASIS,-0.0077493194810254185,-0.02853957398099041,0.013040935018939572
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,COAGULATION,-0.009808009322026967,-0.019463073006165198,-1.5294563788873644e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,COMPLEMENT,-0.009880486571375413,-0.01881781178700094,-9.431613557498875e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,DNA_REPAIR,0.0023099056895276027,-0.00911613464729408,0.013735946026349284
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,E2F_TARGETS,-0.004772745157555103,-0.0137765437790377,0.004231053463927494
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,EPITHELIAL_MESENCHYMAL_TRANSITION,-0.019450152607293436,-0.045397729346560584,0.006497424131973715
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,ESTROGEN_RESPONSE_EARLY,-0.0058962408182309245,-0.013765823414506153,0.0019733417780443043
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,ESTROGEN_RESPONSE_LATE,-0.005060069268851386,-0.01146728900491548,0.0013471504672127087
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,FATTY_ACID_METABOLISM,0.009841867236626056,-0.0040243185318802905,0.0237080530051324
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,G2M_CHECKPOINT,-0.005592473526904396,-0.013260312241445563,0.0020753651876367716
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,GLYCOLYSIS,-0.004017699073815217,-0.012914329044025317,0.004878930896394882
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,HEDGEHOG_SIGNALING,0.0022623180610563676,-0.00911988026469419,0.013644516386806926
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,HEME_METABOLISM,-0.006027250849123256,-0.013981261288620019,0.0019267595903735071
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,HYPOXIA,-0.008462779458457081,-0.01782134324562886,8.95784328714698e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,IL2_STAT5_SIGNALING,-0.007420683421833774,-0.01409972824472601,-7.41638598941538e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,IL6_JAK_STAT3_SIGNALING,-0.015364860196509511,-0.027938316551444554,-0.0027914038415744694
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,INFLAMMATORY_RESPONSE,-0.010316079573658987,-0.018040729762974442,-0.002591429384343531
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,INTERFERON_ALPHA_RESPONSE,-0.003600172063709106,-0.03085379940272807,0.02365345527530986
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,INTERFERON_GAMMA_RESPONSE,-0.006529852843636608,-0.02762423075953106,0.014564525072257844
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,KRAS_SIGNALING_DN,-0.005586114849198243,-0.012550926816836328,0.001378697118439842
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,KRAS_SIGNALING_UP,-0.005501741310394825,-0.015318164125168161,0.00431468150437851
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,MITOTIC_SPINDLE,-0.004205694323696774,-0.012775743593800352,0.0043643549464068045
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,MTORC1_SIGNALING,-0.0011794350352118954,-0.01412521213156046,0.01176634206113667
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,MYC_TARGETS_V1,0.003540193497697408,-0.010347185006066548,0.017427572001461365
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,MYC_TARGETS_V2,0.0014232117859848126,-0.0087379232063854,0.011584346778355025
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,MYOGENESIS,-0.013543948853652621,-0.03450575114355448,0.00741785343624924
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,NOTCH_SIGNALING,0.0025451841683823417,-0.009419576863489687,0.01450994520025437
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,OXIDATIVE_PHOSPHORYLATION,0.008537487999882742,-0.014670126657236625,0.03174510265700211
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,P53_PATHWAY,-0.004265510751680912,-0.01108795604946916,0.002556934546107335
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,PANCREAS_BETA_CELLS,5.982053838484713e-4,-0.007428967249959553,0.008625378017656496
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,PEROXISOME,0.009119893055087314,-0.008544620784325187,0.026784406894499815
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,PI3K_AKT_MTOR_SIGNALING,2.1063683616984186e-4,-0.00581412709839242,0.0062354007707321035
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,PROTEIN_SECRETION,0.0022465529785459237,-0.011787443266602244,0.01628054922369409
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,REACTIVE_OXYGEN_SPECIES_PATHWAY,-0.010015159077884306,-0.02646182489016418,0.006431506734395569
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,SPERMATOGENESIS,-0.004083693674683975,-0.009101720340277198,9.343329909092483e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,TGF_BETA_SIGNALING,-0.008642317768531416,-0.02582114970408833,0.0085365141670255
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,TNFA_SIGNALING_VIA_NFKB,-0.005107935439147893,-0.013412185442690589,0.003196314564394804
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,UNFOLDED_PROTEIN_RESPONSE,-0.003175898618556272,-0.015890983051877985,0.009539185814765443
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,UV_RESPONSE_DN,-0.005110634236414668,-0.020339550734398353,0.010118282261569016
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,UV_RESPONSE_UP,-0.008035941514096812,-0.015231244263043443,-8.406387651501805e-4
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,WNT_BETA_CATENIN_SIGNALING,0.001136426631187959,-0.00688183710298701,0.009154690365362927
+"all 30, animal-weighted minus all 30, equal weights",three mouse cohorts,XENOBIOTIC_METABOLISM,-1.551160194541712e-4,-0.014167711127348952,0.01385747908844061
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",ADIPOGENESIS,0.005148989835154882,-0.005233977360691016,0.01553195703100078
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",ALLOGRAFT_REJECTION,-0.0132315032082444,-0.027360211120228246,8.972047037394491e-4
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",ANDROGEN_RESPONSE,0.002096683764485574,-0.008243500681048115,0.012436868210019263
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",ANGIOGENESIS,-0.01806917346186432,-0.0524572865204617,0.016318939596733063
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",APICAL_JUNCTION,-0.00932982629257939,-0.01849802544578715,-1.6162713937163155e-4
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",APICAL_SURFACE,-0.004634084220058954,-0.016949998511815674,0.007681830071697766
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",APOPTOSIS,-0.013134372906327352,-0.02318121989877843,-0.0030875259138762757
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",BILE_ACID_METABOLISM,0.007616172960831058,-0.014232069878782054,0.02946441580044417
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",CHOLESTEROL_HOMEOSTASIS,-0.0070405476291304225,-0.025051942434338965,0.01097084717607812
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",COAGULATION,-0.012042015133412853,-0.022121469191679857,-0.001962561075145851
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",COMPLEMENT,-0.011982025489410963,-0.02165723448823413,-0.0023068164905877975
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",DNA_REPAIR,0.0017504695782155633,-0.008360352946469992,0.011861292102901119
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",E2F_TARGETS,-4.7457745191092915e-4,-0.008062342056046251,0.007113187152224392
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",EPITHELIAL_MESENCHYMAL_TRANSITION,-0.019886864531295956,-0.0455846155469094,0.00581088648431749
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",ESTROGEN_RESPONSE_EARLY,-0.007790078479290807,-0.014370193343915375,-0.0012099636146662386
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",ESTROGEN_RESPONSE_LATE,-0.00581567859474208,-0.01226064902239532,6.292918329111616e-4
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",FATTY_ACID_METABOLISM,0.007906970884305586,-0.005560177471479246,0.021374119240090417
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",G2M_CHECKPOINT,-5.752020677394221e-4,-0.006592637916639518,0.005442233781160674
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",GLYCOLYSIS,-0.003910687398684942,-0.010342419123000237,0.0025210443256303535
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",HEDGEHOG_SIGNALING,0.004235482496352194,-0.005044043902734479,0.013515008895438867
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",HEME_METABOLISM,-0.0050812690954318285,-0.010645501313395464,4.8296312253180793e-4
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",HYPOXIA,-0.008849074194031914,-0.0168091496871189,-8.889987009449291e-4
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",IL2_STAT5_SIGNALING,-0.006118903479632953,-0.012140135206366948,-9.767175289895989e-5
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",IL6_JAK_STAT3_SIGNALING,-0.022354628710140156,-0.03668552756183703,-0.008023729858443285
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",INFLAMMATORY_RESPONSE,-0.012934962486460533,-0.021942228620038817,-0.003927696352882249
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",INTERFERON_ALPHA_RESPONSE,-0.0031266430828444935,-0.02972426309226382,0.023470976926574832
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",INTERFERON_GAMMA_RESPONSE,-0.005432791925673364,-0.025166618167758177,0.01430103431641145
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",KRAS_SIGNALING_DN,-0.00756897466507489,-0.01602628848122266,8.8833915107288e-4
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",KRAS_SIGNALING_UP,-0.0063752806635877235,-0.018104958241141215,0.005354396913965767
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",MITOTIC_SPINDLE,-0.0019749672020707987,-0.008317754096896581,0.004367819692754985
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",MTORC1_SIGNALING,0.0014371993523146775,-0.010449403455707428,0.013323802160336783
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",MYC_TARGETS_V1,0.005601840985149709,-0.00553522389352171,0.016738905863821128
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",MYC_TARGETS_V2,9.88683740321572e-4,-0.008703193998074382,0.010680561478717526
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",MYOGENESIS,-0.008675569836328778,-0.03066065641680181,0.013309516744144254
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",NOTCH_SIGNALING,0.001669685306769475,-0.00910277596197394,0.01244214657551289
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",OXIDATIVE_PHOSPHORYLATION,0.00793524192202355,-0.013154079601784673,0.029024563445831774
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",P53_PATHWAY,-0.003162060451917137,-0.007338584664822725,0.0010144637609884512
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",PANCREAS_BETA_CELLS,0.00132376771680498,-0.009568270648051247,0.012215806081661207
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",PEROXISOME,0.006103779767560047,-0.01294653910406519,0.025154098639185284
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",PI3K_AKT_MTOR_SIGNALING,0.0050058048877639205,-6.320057890621764e-4,0.010643615564590017
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",PROTEIN_SECRETION,0.003020887567670494,-0.008252500901392472,0.01429427603673346
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",REACTIVE_OXYGEN_SPECIES_PATHWAY,-0.010010908369694649,-0.022027745681560202,0.0020059289421709044
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",SPERMATOGENESIS,-0.0014818931184589212,-0.007884356197460179,0.004920569960542336
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",TGF_BETA_SIGNALING,-0.009997605713584878,-0.024714460546149956,0.004719249118980199
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",TNFA_SIGNALING_VIA_NFKB,-0.005628441826042829,-0.014547565149497423,0.0032906814974117647
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",UNFOLDED_PROTEIN_RESPONSE,0.002292778570025855,-0.00857161625933904,0.01315717339939075
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",UV_RESPONSE_DN,-0.0034019093720585314,-0.016208973813755252,0.00940515506963819
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",UV_RESPONSE_UP,-0.005536295533297708,-0.012538645753483582,0.0014660546868881649
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",WNT_BETA_CATENIN_SIGNALING,0.001926030519223243,-0.0043290643815546,0.008181125420001087
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, all nuclei",XENOBIOTIC_METABOLISM,-0.0017905663735608979,-0.014496746394099671,0.010915613646977875
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",ADIPOGENESIS,0.00586742784649541,-0.005220597410130326,0.016955453103121146
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",ALLOGRAFT_REJECTION,-0.00769000013042731,-0.01694453613412437,0.0015645358732697505
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",ANDROGEN_RESPONSE,0.0012065068602170603,-0.007772083172008466,0.010185096892442586
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",ANGIOGENESIS,-0.0094736842105263,-0.03262967297617775,0.01368230455512515
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",APICAL_JUNCTION,-0.005820793857204798,-0.013310698141300242,0.0016691104268906458
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",APICAL_SURFACE,-0.008253518524221626,-0.02075898592187619,0.004251948873432939
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",APOPTOSIS,-0.01039318220884966,-0.01936239314442602,-0.0014239712732733011
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",BILE_ACID_METABOLISM,0.007261929672475853,-0.016354579393038044,0.03087843873798975
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",CHOLESTEROL_HOMEOSTASIS,-0.010785937888063146,-0.027690954036446905,0.006119078260320612
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",COAGULATION,-0.0029838736715057657,-0.01211409308623843,0.006146345743226899
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",COMPLEMENT,-0.007236655245139723,-0.014400749904797783,-7.256058548166244e-5
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",DNA_REPAIR,2.0833446362011898e-4,-0.00878939385675463,0.009206062783994868
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",E2F_TARGETS,-0.001348547301500691,-0.008660589250769948,0.005963494647768566
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",EPITHELIAL_MESENCHYMAL_TRANSITION,-0.011780354956413497,-0.03393233312775448,0.010371623214927485
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",ESTROGEN_RESPONSE_EARLY,-0.008136138030850004,-0.015109934486010161,-0.0011623415756898464
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",ESTROGEN_RESPONSE_LATE,-0.005593153979529086,-0.012806902295708713,0.0016205943366505412
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",FATTY_ACID_METABOLISM,0.0062582976374754296,-0.006128858760622295,0.018645454035573154
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",G2M_CHECKPOINT,-7.302249503964298e-4,-0.00632186415351382,0.00486141425272096
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",GLYCOLYSIS,-0.0032431691559982045,-0.010976814202095739,0.00449047589009933
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",HEDGEHOG_SIGNALING,0.003509592887225077,-0.0062823500388364,0.013301535813286554
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",HEME_METABOLISM,-0.0061020856904980825,-0.012242460144041345,3.828876304517916e-5
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",HYPOXIA,-0.007044534412955494,-0.015516997638213424,0.0014279288123024356
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",IL2_STAT5_SIGNALING,-4.028616003612928e-4,-0.0075976236918917734,0.006791900491169188
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",IL6_JAK_STAT3_SIGNALING,-0.015360685210997316,-0.0277308096357029,-0.002990560786291733
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",INFLAMMATORY_RESPONSE,-0.009367647058823536,-0.017267089115937627,-0.001468205001709447
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",INTERFERON_ALPHA_RESPONSE,-0.005420145058727455,-0.027136410804893082,0.016296120687438173
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",INTERFERON_GAMMA_RESPONSE,-0.004228216908155558,-0.020622362368676057,0.012165928552364941
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",KRAS_SIGNALING_DN,-0.01011022146474827,-0.021327799530444915,0.0011073566009483747
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",KRAS_SIGNALING_UP,0.0020771183335950294,-0.00698614779907524,0.011140384466265299
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",MITOTIC_SPINDLE,-0.003647671246590045,-0.010425386783470023,0.003130044290289934
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",MTORC1_SIGNALING,0.003066265107202426,-0.0075551528168858965,0.013687683031290749
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",MYC_TARGETS_V1,0.00452531632950115,-0.005335492070677935,0.014386124729680235
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",MYC_TARGETS_V2,7.309005548442604e-4,-0.009951037258241922,0.011412838367930443
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",MYOGENESIS,-0.006896329891601605,-0.030096222443754123,0.016303562660550913
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",NOTCH_SIGNALING,-0.0011181319395687783,-0.0105843227650219,0.008348058885884344
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",OXIDATIVE_PHOSPHORYLATION,0.0065382789266779096,-0.015656326591913163,0.02873288444526898
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",P53_PATHWAY,-3.787430465143071e-4,-0.005002709965002342,0.004245223871973728
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",PANCREAS_BETA_CELLS,NA,NA,NA
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",PEROXISOME,0.004271907601231639,-0.01348310485677183,0.02202692005923511
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",PI3K_AKT_MTOR_SIGNALING,0.0046267886719704165,1.2368639994022462e-4,0.009129890944000608
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",PROTEIN_SECRETION,8.732030548068703e-4,-0.010287156419076975,0.012033562528690716
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",REACTIVE_OXYGEN_SPECIES_PATHWAY,-0.007750234411626922,-0.022389987192308135,0.006889518369054293
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",SPERMATOGENESIS,-0.0029203116159638443,-0.009496337352159314,0.003655714120231626
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",TGF_BETA_SIGNALING,-0.009354086773441628,-0.0243075099025714,0.0055993363556881455
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",TNFA_SIGNALING_VIA_NFKB,-0.0022047487522016684,-0.010400237789219275,0.005990740284815938
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",UNFOLDED_PROTEIN_RESPONSE,7.598325625284286e-4,-0.008594808621676563,0.01011447374673342
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",UV_RESPONSE_DN,-0.001297963266048363,-0.011950637885641815,0.009354711353545089
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",UV_RESPONSE_UP,-1.6284815813116804e-4,-0.006315941267216363,0.005990244950954027
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",WNT_BETA_CATENIN_SIGNALING,-1.0811395210552632e-4,-0.006826796949633876,0.006610569045422824
+"all 30, animal-weighted minus all 30, equal weights","mouse and human, cardiomyocyte",XENOBIOTIC_METABOLISM,2.4326349452619134e-4,-0.014220682375346252,0.014707209364398635

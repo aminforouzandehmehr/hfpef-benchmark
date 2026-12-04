@@ -1,0 +1,18 @@
+dataset,programs_scored,programs_negative
+HFD+L-NAME | GSE284354,50,21
+HFD+L-NAME | GSE180065,50,34
+HFD+L-NAME | GSE194151,50,37
+db/db+Aldo | GSE284354,50,13
+sensitivity | GSE194151 as deposited,50,41
+sensitivity | GSE194151 females only,50,24
+sensitivity | GSE236584 as deposited,50,49
+sensitivity | GSE236584 reversed,50,1
+HFD+L-NAME | consensus of 3,50,17
+"Human bulk RNA, HFpEF",50,41
+"Human bulk RNA, HFrEF",50,31
+"Human protein, HFpEF subgroup 1",42,18
+"Human protein, HFpEF subgroup 2",42,13
+"Human nuclear RNA, all nuclei",50,41
+"Human nuclear RNA, cardiomyocyte",49,39
+"Human nuclear RNA, fibroblast",50,30
+"Human nuclear RNA, endothelial",49,36

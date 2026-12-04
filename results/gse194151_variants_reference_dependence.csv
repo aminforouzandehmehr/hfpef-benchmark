@@ -1,0 +1,253 @@
+variant,dataset,statistic,rho,lo,hi
+"unflagged, equal weights (primary)",GSE194151 version,bulk|gene,-0.07404934087309357,-0.12868586753849479,-0.018964633410450304
+"unflagged, equal weights (primary)",GSE194151 version,bulk|program,-0.004561824729891957,-0.24183885801243313,0.2332299987276323
+"unflagged, equal weights (primary)",GSE194151 version,bulk|oxphos genes,-0.0426636670416198,-0.1717690628395138,0.08788247612196108
+"unflagged, equal weights (primary)",GSE194151 version,nuc_all|gene,0.056812213201239935,0.008175381892219604,0.1051808776664518
+"unflagged, equal weights (primary)",GSE194151 version,nuc_all|program,0.5228811524609844,0.34475948955075725,0.6646566685429947
+"unflagged, equal weights (primary)",GSE194151 version,nuc_all|oxphos genes,-0.11169837809131705,-0.1815370772269275,-0.040738595737275965
+"unflagged, equal weights (primary)",GSE194151 version,nuc_cm|gene,0.02930772628272618,-0.02140433082318747,0.07986935921438047
+"unflagged, equal weights (primary)",GSE194151 version,nuc_cm|program,0.5033673469387755,0.3631836684909921,0.6212656627845935
+"unflagged, equal weights (primary)",GSE194151 version,nuc_cm|oxphos genes,-0.15977190443210607,-0.22151661488782162,-0.0967512149581275
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_all|gene, bulk",-0.08127682788211575,-0.13463504039954471,-0.027448627867693358
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_all|gene, nuclear",0.04355463207933528,-0.010687293301161608,0.09754098850239386
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_all|program, bulk",0.010228091236494598,-0.2494508384688499,0.26853474223108753
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_all|program, nuclear",0.48648259303721486,0.3275110441418042,0.6186692792398498
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_cm|gene, bulk",-0.11074195372664604,-0.16703761107305193,-0.053726568787560894
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_cm|gene, nuclear",-0.0024005096501572743,-0.05494110350742925,0.050153340908494104
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_cm|program, bulk",-0.06959183673469388,-0.28526918255415107,0.15279373754951822
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_cm|program, nuclear",0.3593877551020408,0.15721963460434701,0.5326451417711502
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_all|gene, nuclear minus bulk",0.12483145996145104,0.07006305694210443,0.17959986298079764
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_all|program, nuclear minus bulk",0.47625450180072026,0.19154595444026845,0.7609630491611721
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_cm|gene, nuclear minus bulk",0.10834144407648877,0.05438279424259288,0.16230009391038466
+"unflagged, equal weights (primary)",GSE194151 version,"common nuc_cm|program, nuclear minus bulk",0.4289795918367347,0.10713298580447261,0.7508261978689967
+"unflagged, animal-weighted",GSE194151 version,bulk|gene,-0.06857562757915989,-0.11638961681084639,-0.02044451530341542
+"unflagged, animal-weighted",GSE194151 version,bulk|program,-0.03971188475390156,-0.2880705884093456,0.21365247301914692
+"unflagged, animal-weighted",GSE194151 version,bulk|oxphos genes,-0.045303337082864645,-0.2261045122215396,0.13851531015123814
+"unflagged, animal-weighted",GSE194151 version,nuc_all|gene,0.04271864967787657,-0.009846250736441426,0.0950481086748802
+"unflagged, animal-weighted",GSE194151 version,nuc_all|program,0.5087635054021609,0.2497649450171935,0.6998252437746856
+"unflagged, animal-weighted",GSE194151 version,nuc_all|oxphos genes,-0.1544165509408604,-0.24327855868363377,-0.06298401902228558
+"unflagged, animal-weighted",GSE194151 version,nuc_cm|gene,0.02438968871232736,-0.022244007854277985,0.07091748259262849
+"unflagged, animal-weighted",GSE194151 version,nuc_cm|program,0.5218367346938776,0.2918011450208555,0.6948055608487691
+"unflagged, animal-weighted",GSE194151 version,nuc_cm|oxphos genes,-0.20463210439797627,-0.2794185202114394,-0.12737779334893728
+"unflagged, animal-weighted",GSE194151 version,"common nuc_all|gene, bulk",-0.07633390286351749,-0.1251926621515503,-0.027105791067111168
+"unflagged, animal-weighted",GSE194151 version,"common nuc_all|gene, nuclear",0.02968199773805111,-0.02119694313507782,0.08040759307812262
+"unflagged, animal-weighted",GSE194151 version,"common nuc_all|program, bulk",-0.042496998799519806,-0.34687570928834677,0.26998023723195513
+"unflagged, animal-weighted",GSE194151 version,"common nuc_all|program, nuclear",0.4640096038415366,0.2507403612633123,0.6343221480288138
+"unflagged, animal-weighted",GSE194151 version,"common nuc_cm|gene, bulk",-0.10159714996389359,-0.15086303382709135,-0.05182785198407943
+"unflagged, animal-weighted",GSE194151 version,"common nuc_cm|gene, nuclear",-0.00861668679879435,-0.04793811672687017,0.03073140898789009
+"unflagged, animal-weighted",GSE194151 version,"common nuc_cm|program, bulk",-0.056938775510204084,-0.30196692929152413,0.19514623682686894
+"unflagged, animal-weighted",GSE194151 version,"common nuc_cm|program, nuclear",0.3383673469387755,0.07260793850710597,0.5592624527717941
+"unflagged, animal-weighted",GSE194151 version,"common nuc_all|gene, nuclear minus bulk",0.1060159006015686,0.039373434162092824,0.17265836704104437
+"unflagged, animal-weighted",GSE194151 version,"common nuc_all|program, nuclear minus bulk",0.5065066026410564,0.10706410643637515,0.9059490988457377
+"unflagged, animal-weighted",GSE194151 version,"common nuc_cm|gene, nuclear minus bulk",0.09298046316509924,0.03348495854546091,0.15247596778473757
+"unflagged, animal-weighted",GSE194151 version,"common nuc_cm|program, nuclear minus bulk",0.3953061224489796,-0.04376062053039598,0.8343728654283552
+"all 30, equal weights",GSE194151 version,bulk|gene,-0.0277950767010523,-0.07743590491016165,0.0219832229854825
+"all 30, equal weights",GSE194151 version,bulk|program,0.21661464585834334,-0.02752043677750839,0.43636342430201497
+"all 30, equal weights",GSE194151 version,bulk|oxphos genes,-0.0028706411698537684,-0.15741952311375768,0.15181549627092636
+"all 30, equal weights",GSE194151 version,nuc_all|gene,0.042691163551150095,-0.028310895217599778,0.11326460230445788
+"all 30, equal weights",GSE194151 version,nuc_all|program,0.4689075630252101,0.16776187545971888,0.6900102557536194
+"all 30, equal weights",GSE194151 version,nuc_all|oxphos genes,-0.1352697145319962,-0.3757352128403362,0.1222618777794612
+"all 30, equal weights",GSE194151 version,nuc_cm|gene,0.037898063854402954,-0.012308947156358158,0.08791446383654418
+"all 30, equal weights",GSE194151 version,nuc_cm|program,0.44173469387755104,0.07825571479618723,0.7015529078718274
+"all 30, equal weights",GSE194151 version,nuc_cm|oxphos genes,-0.17258653326889625,-0.3263134229636426,-0.009965676901922038
+"all 30, equal weights",GSE194151 version,"common nuc_all|gene, bulk",-0.03782208460010819,-0.08704172185878542,0.01158175548116968
+"all 30, equal weights",GSE194151 version,"common nuc_all|gene, nuclear",0.0347482462891106,-0.04511817405855438,0.11417329007140682
+"all 30, equal weights",GSE194151 version,"common nuc_all|program, bulk",0.16206482593037214,-0.10072258546603385,0.4037140408165562
+"all 30, equal weights",GSE194151 version,"common nuc_all|program, nuclear",0.39774309723889556,0.05676418902355952,0.6556269517097415
+"all 30, equal weights",GSE194151 version,"common nuc_cm|gene, bulk",-0.06348228084671319,-0.11596528164541386,-0.01064578041760777
+"all 30, equal weights",GSE194151 version,"common nuc_cm|gene, nuclear",0.007843901115117341,-0.04897981020363938,0.06461699955748315
+"all 30, equal weights",GSE194151 version,"common nuc_cm|program, bulk",0.0463265306122449,-0.2269356262290063,0.31282676901329914
+"all 30, equal weights",GSE194151 version,"common nuc_cm|program, nuclear",0.18091836734693878,-0.15761393912841773,0.48139834435210327
+"all 30, equal weights",GSE194151 version,"common nuc_all|gene, nuclear minus bulk",0.0725703308892188,-0.011563992584174343,0.15670465436261194
+"all 30, equal weights",GSE194151 version,"common nuc_all|program, nuclear minus bulk",0.23567827130852342,-0.24395655810729866,0.7153131007243455
+"all 30, equal weights",GSE194151 version,"common nuc_cm|gene, nuclear minus bulk",0.07132618196183053,0.0012229804369386504,0.1414293834867224
+"all 30, equal weights",GSE194151 version,"common nuc_cm|program, nuclear minus bulk",0.13459183673469388,-0.4120018188746013,0.6811854923439891
+"all 30, animal-weighted",GSE194151 version,bulk|gene,-0.02607410614446037,-0.07667734831232156,0.024663115973941982
+"all 30, animal-weighted",GSE194151 version,bulk|program,0.22304921968787514,-0.020937679721177917,0.44196173050917315
+"all 30, animal-weighted",GSE194151 version,bulk|oxphos genes,2.1297337832770904e-4,-0.14930075608879798,0.14971718168623865
+"all 30, animal-weighted",GSE194151 version,nuc_all|gene,0.043343198651221104,-0.02938774832168368,0.11561761341086826
+"all 30, animal-weighted",GSE194151 version,nuc_all|program,0.46554621848739497,0.16106203815819628,0.6891111913861366
+"all 30, animal-weighted",GSE194151 version,nuc_all|oxphos genes,-0.13475977215544804,-0.38069678260886647,0.12898271547320153
+"all 30, animal-weighted",GSE194151 version,nuc_cm|gene,0.03862092446450675,-0.012780164056786563,0.08981843907380771
+"all 30, animal-weighted",GSE194151 version,nuc_cm|program,0.44224489795918365,0.06861973167720581,0.7070741938127809
+"all 30, animal-weighted",GSE194151 version,nuc_cm|oxphos genes,-0.17229556440251784,-0.32838184176588603,-0.007049451780047384
+"all 30, animal-weighted",GSE194151 version,"common nuc_all|gene, bulk",-0.035878848392381014,-0.08584750291728414,0.014269852871753834
+"all 30, animal-weighted",GSE194151 version,"common nuc_all|gene, nuclear",0.03544616465698929,-0.04711225269337009,0.11752359828649865
+"all 30, animal-weighted",GSE194151 version,"common nuc_all|program, bulk",0.1781032412965186,-0.0856265302955522,0.4185089043978235
+"all 30, animal-weighted",GSE194151 version,"common nuc_all|program, nuclear",0.39812725090036016,0.047844315969829375,0.6612108353404144
+"all 30, animal-weighted",GSE194151 version,"common nuc_cm|gene, bulk",-0.061835355978657816,-0.11544739794550003,-0.007864098149907094
+"all 30, animal-weighted",GSE194151 version,"common nuc_cm|gene, nuclear",0.008922902471431092,-0.0504504193645428,0.0682333760182239
+"all 30, animal-weighted",GSE194151 version,"common nuc_cm|program, bulk",0.0563265306122449,-0.21816420844601014,0.3225585809376496
+"all 30, animal-weighted",GSE194151 version,"common nuc_cm|program, nuclear",0.16714285714285715,-0.18124540151816257,0.47825706131064105
+"all 30, animal-weighted",GSE194151 version,"common nuc_all|gene, nuclear minus bulk",0.0713250130493703,-0.014825777095477846,0.15747580319421844
+"all 30, animal-weighted",GSE194151 version,"common nuc_all|program, nuclear minus bulk",0.22002400960384155,-0.27037780364894615,0.7104258228566293
+"all 30, animal-weighted",GSE194151 version,"common nuc_cm|gene, nuclear minus bulk",0.0707582584500889,-9.587192298417119e-4,0.1424752361300195
+"all 30, animal-weighted",GSE194151 version,"common nuc_cm|program, nuclear minus bulk",0.11081632653061224,-0.44883255876258443,0.6704652118238089
+females only,GSE194151 version,bulk|gene,-0.057562368473789496,-0.1060569939539743,-0.00879457060644033
+females only,GSE194151 version,bulk|program,-0.04979591836734694,-0.31392416819508856,0.2214861498696734
+females only,GSE194151 version,bulk|oxphos genes,-0.03532658417697788,-0.2686416008381547,0.2019039323387636
+females only,GSE194151 version,nuc_all|gene,0.022128686645311507,-0.039261358865485894,0.08335230839829584
+females only,GSE194151 version,nuc_all|program,0.4768787515006002,0.13200668837477436,0.7187679022924932
+females only,GSE194151 version,nuc_all|oxphos genes,-0.1696548290165349,-0.27255754533689014,-0.06291473763982915
+females only,GSE194151 version,nuc_cm|gene,0.013094707846334522,-0.039182813530303416,0.06530074075901865
+females only,GSE194151 version,nuc_cm|program,0.4751020408163265,0.1549081936296577,0.7049701304888789
+females only,GSE194151 version,nuc_cm|oxphos genes,-0.2272586833576927,-0.3155455785965788,-0.13507102795402381
+females only,GSE194151 version,"common nuc_all|gene, bulk",-0.06531655944841551,-0.11605597515725505,-0.01423712597868018
+females only,GSE194151 version,"common nuc_all|gene, nuclear",0.009550392644799056,-0.04691884114095462,0.06595877841721051
+females only,GSE194151 version,"common nuc_all|program, bulk",-0.04854741896758703,-0.37005246569756173,0.28334253985926766
+females only,GSE194151 version,"common nuc_all|program, nuclear",0.38391356542617044,0.10799772694704998,0.6049151730655379
+females only,GSE194151 version,"common nuc_cm|gene, bulk",-0.08282388626664028,-0.13269941539706226,-0.03252997030649002
+females only,GSE194151 version,"common nuc_cm|gene, nuclear",-0.0178905344710363,-0.057858401861725105,0.022134590898642625
+females only,GSE194151 version,"common nuc_cm|program, bulk",-0.022346938775510205,-0.29415778994194153,0.2528082449656162
+females only,GSE194151 version,"common nuc_cm|program, nuclear",0.30326530612244895,-0.0176639235587958,0.5675418669062543
+females only,GSE194151 version,"common nuc_all|gene, nuclear minus bulk",0.07486695209321456,-0.002797549110480163,0.1525314532969093
+females only,GSE194151 version,"common nuc_all|program, nuclear minus bulk",0.43246098439375746,-0.04346958800326095,0.9083915567907759
+females only,GSE194151 version,"common nuc_cm|gene, nuclear minus bulk",0.06493335179560397,-0.003225653560404343,0.13309235715161227
+females only,GSE194151 version,"common nuc_cm|program, nuclear minus bulk",0.32561224489795915,-0.20357652324112463,0.8548010130370429
+males only (as deposited),GSE194151 version,bulk|gene,0.011663311446050694,-0.053961075601553145,0.07718738090768798
+males only (as deposited),GSE194151 version,bulk|program,0.33771908763505404,0.06045317534650833,0.5666024139805053
+males only (as deposited),GSE194151 version,bulk|oxphos genes,6.449193850768653e-4,-0.11284481858534265,0.11411804675912622
+males only (as deposited),GSE194151 version,nuc_all|gene,0.05445535589499066,-0.04025220497185861,0.1481931666939053
+males only (as deposited),GSE194151 version,nuc_all|program,0.4585354141656663,0.10536278168934166,0.7089924954527584
+males only (as deposited),GSE194151 version,nuc_all|oxphos genes,-0.08473142535503485,-0.3848395549132027,0.2315797252626059
+males only (as deposited),GSE194151 version,nuc_cm|gene,0.0488339878203397,-0.022058424920702764,0.1192377652712983
+males only (as deposited),GSE194151 version,nuc_cm|program,0.3873469387755102,-0.09117112555435192,0.7205436392719528
+males only (as deposited),GSE194151 version,nuc_cm|oxphos genes,-0.10913732232418967,-0.2850235642501665,0.07385911796553163
+males only (as deposited),GSE194151 version,"common nuc_all|gene, bulk",0.005047505555382884,-0.058241496305220075,0.06829609666063224
+males only (as deposited),GSE194151 version,"common nuc_all|gene, nuclear",0.048427680652037286,-0.06291688423323241,0.15858151896935233
+males only (as deposited),GSE194151 version,"common nuc_all|program, bulk",0.34463385354141657,0.02877542860968539,0.5979174790353027
+males only (as deposited),GSE194151 version,"common nuc_all|program, nuclear",0.22448979591836735,-0.20749090130238523,0.5832052013949877
+males only (as deposited),GSE194151 version,"common nuc_cm|gene, bulk",-0.021202204767954803,-0.08959726482404515,0.047391884913792065
+males only (as deposited),GSE194151 version,"common nuc_cm|gene, nuclear",0.029641109889309583,-0.058357901755203355,0.1171830332677672
+males only (as deposited),GSE194151 version,"common nuc_cm|program, bulk",0.14234693877551022,-0.20346750847489736,0.45658447407837327
+males only (as deposited),GSE194151 version,"common nuc_cm|program, nuclear",0.04122448979591837,-0.39954320060248133,0.4665106122955425
+males only (as deposited),GSE194151 version,"common nuc_all|gene, nuclear minus bulk",0.0433801750966544,-0.0693317942418654,0.15609214443517422
+males only (as deposited),GSE194151 version,"common nuc_all|program, nuclear minus bulk",-0.12014405762304922,-0.765088831123225,0.5248007158771265
+males only (as deposited),GSE194151 version,"common nuc_cm|gene, nuclear minus bulk",0.05084331465726438,-0.04476520014864205,0.1464518294631708
+males only (as deposited),GSE194151 version,"common nuc_cm|program, nuclear minus bulk",-0.10112244897959186,-0.8559567245261432,0.6537118265669595
+"unflagged, equal weights (primary)",consensus of the three cohorts,bulk|gene,-0.1283232611469362,-0.1769660245818832,-0.07905513691437871
+"unflagged, equal weights (primary)",consensus of the three cohorts,bulk|program,-0.1942376950780312,-0.39307433996681107,0.021952928964938494
+"unflagged, equal weights (primary)",consensus of the three cohorts,bulk|oxphos genes,-0.2544791901012373,-0.3910396498637078,-0.10695530266306859
+"unflagged, equal weights (primary)",consensus of the three cohorts,nuc_all|gene,-0.009932566808777372,-0.055195547492615585,0.03537115296758046
+"unflagged, equal weights (primary)",consensus of the three cohorts,nuc_all|program,0.30948379351740696,0.03396962370545381,0.5412813342213885
+"unflagged, equal weights (primary)",consensus of the three cohorts,nuc_all|oxphos genes,-0.12421596360505516,-0.23034887256944697,-0.015162604811296441
+"unflagged, equal weights (primary)",consensus of the three cohorts,nuc_cm|gene,-0.021238161917372215,-0.05271912321027057,0.010284970989107533
+"unflagged, equal weights (primary)",consensus of the three cohorts,nuc_cm|program,0.19816326530612244,-0.06649846989701526,0.4367735715447764
+"unflagged, equal weights (primary)",consensus of the three cohorts,nuc_cm|oxphos genes,-0.17672309065792569,-0.27022946955157245,-0.07991408038875873
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_all|gene, bulk",-0.131695593505529,-0.18224671068799989,-0.08045011435441476
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_all|gene, nuclear",-0.011036076384635465,-0.06248560442777209,0.0404719513947446
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_all|program, bulk",-0.22141656662665066,-0.43275199360778516,0.012986710869724992
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_all|program, nuclear",0.29325330132052824,0.0869464557040505,0.4754411830821921
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_cm|gene, bulk",-0.14562681257176924,-0.19726922777967612,-0.09317842670490926
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_cm|gene, nuclear",-0.030044452148207303,-0.06285615450045631,0.00283212886776396
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_cm|program, bulk",-0.3004081632653061,-0.48835756087952575,-0.08582350771973785
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_cm|program, nuclear",0.045714285714285714,-0.13910753235555304,0.22745855856602717
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_all|gene, nuclear minus bulk",0.12065951712089354,0.06903711599666132,0.17228191824512576
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_all|program, nuclear minus bulk",0.5146698679471788,0.2603952462182456,0.7689444896761121
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_cm|gene, nuclear minus bulk",0.11558236042356193,0.0695205323007253,0.16164418854639856
+"unflagged, equal weights (primary)",consensus of the three cohorts,"common nuc_cm|program, nuclear minus bulk",0.3461224489795918,0.11652636946269562,0.5757185284964881
+"unflagged, animal-weighted",consensus of the three cohorts,bulk|gene,-0.12442709064389351,-0.17345332091492427,-0.07478569223442764
+"unflagged, animal-weighted",consensus of the three cohorts,bulk|program,-0.207202881152461,-0.4097257387348909,0.0147865641836741
+"unflagged, animal-weighted",consensus of the three cohorts,bulk|oxphos genes,-0.24918185226846645,-0.39542706876104744,-0.09061464052001697
+"unflagged, animal-weighted",consensus of the three cohorts,nuc_all|gene,-0.01565182779561941,-0.061072806569099594,0.02983384028946599
+"unflagged, animal-weighted",consensus of the three cohorts,nuc_all|program,0.29498199279711884,0.014197198238297742,0.5326450015283001
+"unflagged, animal-weighted",consensus of the three cohorts,nuc_all|oxphos genes,-0.13386287350493098,-0.24277240727309665,-0.02162088546913396
+"unflagged, animal-weighted",consensus of the three cohorts,nuc_cm|gene,-0.024010330636445008,-0.053872578745704246,0.005894826351304705
+"unflagged, animal-weighted",consensus of the three cohorts,nuc_cm|program,0.22693877551020408,-0.030832681265451564,0.45640565018190715
+"unflagged, animal-weighted",consensus of the three cohorts,nuc_cm|oxphos genes,-0.1951321208946723,-0.29100077946436625,-0.09538373899917875
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_all|gene, bulk",-0.12883443569320877,-0.1800088625652461,-0.07696450477192142
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_all|gene, nuclear",-0.017657647143607014,-0.0690179154492187,0.033795977006981864
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_all|program, bulk",-0.20566626650660264,-0.4274416868346563,0.03945783586067101
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_all|program, nuclear",0.3122689075630252,0.1080736431639097,0.49118247697489237
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_cm|gene, bulk",-0.14148445696048037,-0.19275474421041033,-0.08944374618918785
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_cm|gene, nuclear",-0.03345427920138052,-0.06420650090705797,-0.002638580477329632
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_cm|program, bulk",-0.27979591836734696,-0.471344471889535,-0.06304016648463848
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_cm|program, nuclear",0.07479591836734693,-0.11530864194920054,0.2596150075326932
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_all|gene, nuclear minus bulk",0.11117678854960175,0.05791229742772555,0.16444127967147795
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_all|program, nuclear minus bulk",0.5179351740696279,0.2516872957796045,0.7841830523596511
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_cm|gene, nuclear minus bulk",0.10803017775909984,0.06128668406345476,0.1547736714547449
+"unflagged, animal-weighted",consensus of the three cohorts,"common nuc_cm|program, nuclear minus bulk",0.3545918367346939,0.10030447950853727,0.6088791939608506
+"all 30, equal weights",consensus of the three cohorts,bulk|gene,-0.11704779662081725,-0.16554478990281635,-0.06798607196960829
+"all 30, equal weights",consensus of the three cohorts,bulk|program,-0.17051620648259302,-0.37812533037176377,0.05342293960666372
+"all 30, equal weights",consensus of the three cohorts,bulk|oxphos genes,-0.2435845519310086,-0.3818547393852504,-0.09464912541833098
+"all 30, equal weights",consensus of the three cohorts,nuc_all|gene,-0.01658937286238106,-0.06596886290629084,0.03287117315174016
+"all 30, equal weights",consensus of the three cohorts,nuc_all|program,0.2665546218487395,-0.05312360472688124,0.5366766896641973
+"all 30, equal weights",consensus of the three cohorts,nuc_all|oxphos genes,-0.12297710359614698,-0.27955169396828655,0.03996892515735786
+"all 30, equal weights",consensus of the three cohorts,nuc_cm|gene,-0.021028969668848447,-0.05206601869121506,0.010048664625375124
+"all 30, equal weights",consensus of the three cohorts,nuc_cm|program,0.1923469387755102,-0.08758514574979824,0.4441239570191479
+"all 30, equal weights",consensus of the three cohorts,nuc_cm|oxphos genes,-0.18313940411342527,-0.3046412506205443,-0.055772569147026135
+"all 30, equal weights",consensus of the three cohorts,"common nuc_all|gene, bulk",-0.12111931797360066,-0.17152522066488685,-0.0700809453666481
+"all 30, equal weights",consensus of the three cohorts,"common nuc_all|gene, nuclear",-0.018641190873022243,-0.0757520664677058,0.03859158880349323
+"all 30, equal weights",consensus of the three cohorts,"common nuc_all|program, bulk",-0.19010804321728692,-0.41279489699177124,0.054024351299691346
+"all 30, equal weights",consensus of the three cohorts,"common nuc_all|program, nuclear",0.24974789915966386,-0.030382703421814976,0.49350245488704675
+"all 30, equal weights",consensus of the three cohorts,"common nuc_cm|gene, bulk",-0.1325969209612024,-0.18370609292046888,-0.08077276189987326
+"all 30, equal weights",consensus of the three cohorts,"common nuc_cm|gene, nuclear",-0.029665037499800435,-0.06330694405208415,0.0040442111941902045
+"all 30, equal weights",consensus of the three cohorts,"common nuc_cm|program, bulk",-0.2621428571428571,-0.49473381172273934,0.005492952407841476
+"all 30, equal weights",consensus of the three cohorts,"common nuc_cm|program, nuclear",0.026938775510204082,-0.18448257772535273,0.2359772702903405
+"all 30, equal weights",consensus of the three cohorts,"common nuc_all|gene, nuclear minus bulk",0.10247812710057842,0.04659548731034996,0.1583607668908069
+"all 30, equal weights",consensus of the three cohorts,"common nuc_all|program, nuclear minus bulk",0.4398559423769508,0.0632165225416344,0.8164953622122673
+"all 30, equal weights",consensus of the three cohorts,"common nuc_cm|gene, nuclear minus bulk",0.10293188346140197,0.0548900078419593,0.15097375908084465
+"all 30, equal weights",consensus of the three cohorts,"common nuc_cm|program, nuclear minus bulk",0.2890816326530612,-0.06945296073063206,0.6476162260367544
+"all 30, animal-weighted",consensus of the three cohorts,bulk|gene,-0.11670698338523114,-0.16521833666441343,-0.06763227277841416
+"all 30, animal-weighted",consensus of the three cohorts,bulk|program,-0.17205282112845138,-0.37941807499412056,0.051770682797245345
+"all 30, animal-weighted",consensus of the three cohorts,bulk|oxphos genes,-0.24495238095238095,-0.3821774009166558,-0.0971572903657469
+"all 30, animal-weighted",consensus of the three cohorts,nuc_all|gene,-0.016307851699922743,-0.06613610870291398,0.03360153880569929
+"all 30, animal-weighted",consensus of the three cohorts,nuc_all|program,0.2584873949579832,-0.06503139380875662,0.5328357704775134
+"all 30, animal-weighted",consensus of the three cohorts,nuc_all|oxphos genes,-0.12045138900171432,-0.28148154555474,0.047177254902366274
+"all 30, animal-weighted",consensus of the three cohorts,nuc_cm|gene,-0.020664499187277204,-0.05193877361784858,0.01065026794946559
+"all 30, animal-weighted",consensus of the three cohorts,nuc_cm|program,0.1863265306122449,-0.09724705086241878,0.44191904961598844
+"all 30, animal-weighted",consensus of the three cohorts,nuc_cm|oxphos genes,-0.1804876878466363,-0.3044148817103377,-0.050552144075776316
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_all|gene, bulk",-0.12068404187416011,-0.17107049922948966,-0.06966797322075842
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_all|gene, nuclear",-0.018338448645064842,-0.07608785151152841,0.03953357238666835
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_all|program, bulk",-0.18837935174069628,-0.4114931649931626,0.05603595042146741
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_all|program, nuclear",0.23447779111644657,-0.05322323766565369,0.4862357434598765
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_cm|gene, bulk",-0.13219708808164124,-0.18336457724709898,-0.08031523696073338
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_cm|gene, nuclear",-0.029211453006671367,-0.0633071269149765,0.004952332200541571
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_cm|program, bulk",-0.268265306122449,-0.5025892065058984,0.0027770588662138053
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_cm|program, nuclear",0.019489795918367348,-0.19436881368439005,0.23157972629561824
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_all|gene, nuclear minus bulk",0.10234559322909527,0.04613657548122621,0.15855461097696433
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_all|program, nuclear minus bulk",0.4228571428571428,0.03717828604248957,0.808535999671796
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_cm|gene, nuclear minus bulk",0.10298563507496987,0.05474804149403763,0.1512232286559021
+"all 30, animal-weighted",consensus of the three cohorts,"common nuc_cm|program, nuclear minus bulk",0.28775510204081634,-0.0794136027946557,0.6549238068762884
+females only,consensus of the three cohorts,bulk|gene,-0.11984196223284871,-0.16974235434150847,-0.06932861080472007
+females only,consensus of the three cohorts,bulk|program,-0.21267707082833134,-0.41549033901171395,0.010281466310171839
+females only,consensus of the three cohorts,bulk|oxphos genes,-0.24703412073490813,-0.4025178388927856,-0.07769651573424093
+females only,consensus of the three cohorts,nuc_all|gene,-0.020059042978325527,-0.06616042321329207,0.02612779415685351
+females only,consensus of the three cohorts,nuc_all|program,0.2682833133253301,-0.02049807091257495,0.5157462679451799
+females only,consensus of the three cohorts,nuc_all|oxphos genes,-0.14158700067911636,-0.25352799330774356,-0.025903981671040514
+females only,consensus of the three cohorts,nuc_cm|gene,-0.027165633039826304,-0.057004912381795655,0.0027221363121805045
+females only,consensus of the three cohorts,nuc_cm|program,0.2257142857142857,-0.031145001044217267,0.45460777201663893
+females only,consensus of the three cohorts,nuc_cm|oxphos genes,-0.21511598262470422,-0.3135860597979798,-0.11206848083015043
+females only,consensus of the three cohorts,"common nuc_all|gene, bulk",-0.12472052033787383,-0.1768635549220022,-0.07187934121272138
+females only,consensus of the three cohorts,"common nuc_all|gene, nuclear",-0.022691677694102644,-0.07465273920494006,0.029392269755025843
+females only,consensus of the three cohorts,"common nuc_all|program, bulk",-0.22266506602641056,-0.4431991159715319,0.023283793375081987
+females only,consensus of the three cohorts,"common nuc_all|program, nuclear",0.30256902761104443,0.09271130028741373,0.486688600012877
+females only,consensus of the three cohorts,"common nuc_cm|gene, bulk",-0.13656159823046315,-0.18833117811247765,-0.08403520909134565
+females only,consensus of the three cohorts,"common nuc_cm|gene, nuclear",-0.03729260935382429,-0.06786701786750972,-0.006648222089567759
+females only,consensus of the three cohorts,"common nuc_cm|program, bulk",-0.26540816326530614,-0.45837945309400974,-0.04853907487303077
+females only,consensus of the three cohorts,"common nuc_cm|program, nuclear",0.07877551020408163,-0.12501678087621018,0.2761897089222614
+females only,consensus of the three cohorts,"common nuc_all|gene, nuclear minus bulk",0.10202884264377118,0.046348441543551194,0.15770924374399117
+females only,consensus of the three cohorts,"common nuc_all|program, nuclear minus bulk",0.525234093637455,0.24533349754862904,0.805134689726281
+females only,consensus of the three cohorts,"common nuc_cm|gene, nuclear minus bulk",0.09926898887663888,0.05075773300675972,0.14778024474651802
+females only,consensus of the three cohorts,"common nuc_cm|program, nuclear minus bulk",0.3441836734693878,0.06056761220222223,0.6277997347365534
+males only (as deposited),consensus of the three cohorts,bulk|gene,-0.1082322442061935,-0.15811047915368107,-0.05780307856127224
+males only (as deposited),consensus of the three cohorts,bulk|program,-0.10857142857142857,-0.3199873343509374,0.11314429317495457
+males only (as deposited),consensus of the three cohorts,bulk|oxphos genes,-0.23102212223472066,-0.3616522132623695,-0.09149586178521849
+males only (as deposited),consensus of the three cohorts,nuc_all|gene,-0.011006195371672337,-0.06818319793628172,0.04624286974006094
+males only (as deposited),consensus of the three cohorts,nuc_all|program,0.22785114045618246,-0.13976644381526607,0.5402657953244796
+males only (as deposited),consensus of the three cohorts,nuc_all|oxphos genes,-0.10674593771672285,-0.31812878152172874,0.11474780123130401
+males only (as deposited),consensus of the three cohorts,nuc_cm|gene,-0.015124421632306543,-0.05141950872865109,0.02121056620761309
+males only (as deposited),consensus of the three cohorts,nuc_cm|program,0.12285714285714286,-0.2136221102922562,0.4332781619033719
+males only (as deposited),consensus of the three cohorts,nuc_cm|oxphos genes,-0.1537005540656118,-0.30532066534950203,0.0055200977537773425
+males only (as deposited),consensus of the three cohorts,"common nuc_all|gene, bulk",-0.11107174696200661,-0.1623435505410796,-0.05920178065948195
+males only (as deposited),consensus of the three cohorts,"common nuc_all|gene, nuclear",-0.012136382636301648,-0.07980359163314134,0.05564216701356568
+males only (as deposited),consensus of the three cohorts,"common nuc_all|program, bulk",-0.12691476590636255,-0.3538570656860649,0.11414078344115183
+males only (as deposited),consensus of the three cohorts,"common nuc_all|program, nuclear",0.16139255702280914,-0.20168639116754106,0.48547446849926845
+males only (as deposited),consensus of the three cohorts,"common nuc_cm|gene, bulk",-0.12311660582589692,-0.17618199310679267,-0.06933770337983028
+males only (as deposited),consensus of the three cohorts,"common nuc_cm|gene, nuclear",-0.021947396175298648,-0.0643025100989537,0.020486647824248916
+males only (as deposited),consensus of the three cohorts,"common nuc_cm|program, bulk",-0.256530612244898,-0.5155337116981484,0.04542413752986329
+males only (as deposited),consensus of the three cohorts,"common nuc_cm|program, nuclear",-0.049591836734693875,-0.3093982420139096,0.21710387450880547
+males only (as deposited),consensus of the three cohorts,"common nuc_all|gene, nuclear minus bulk",0.09893536432570496,0.03572510756843146,0.16214562108297847
+males only (as deposited),consensus of the three cohorts,"common nuc_all|program, nuclear minus bulk",0.2883073229291717,-0.19275897064089004,0.7693736164992335
+males only (as deposited),consensus of the three cohorts,"common nuc_cm|gene, nuclear minus bulk",0.10116920965059828,0.04766262797153603,0.15467579132966053
+males only (as deposited),consensus of the three cohorts,"common nuc_cm|program, nuclear minus bulk",0.20693877551020412,-0.2638648043627826,0.6777423553831908

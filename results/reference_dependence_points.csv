@@ -1,0 +1,201 @@
+mouse,reference,level,rho,mouse_kind,reference_resampled,n_features
+HFD+L-NAME | GSE284354,"Human bulk RNA, HFpEF",Gene level,-0.04174253511777191,mouse cohort,TRUE,11054
+HFD+L-NAME | GSE180065,"Human bulk RNA, HFpEF",Gene level,-0.1360319338253202,mouse cohort,TRUE,11003
+HFD+L-NAME | GSE194151,"Human bulk RNA, HFpEF",Gene level,-0.07404934087309357,mouse cohort,TRUE,10972
+db/db+Aldo | GSE284354,"Human bulk RNA, HFpEF",Gene level,0.0038569516724228465,mouse cohort,TRUE,11021
+sensitivity | GSE194151 as deposited,"Human bulk RNA, HFpEF",Gene level,-0.0277950767010523,mouse sensitivity,TRUE,10991
+sensitivity | GSE194151 females only,"Human bulk RNA, HFpEF",Gene level,-0.057562368473789496,mouse sensitivity,TRUE,10963
+sensitivity | GSE236584 as deposited,"Human bulk RNA, HFpEF",Gene level,-0.15960756787003852,mouse sensitivity,TRUE,10892
+sensitivity | GSE236584 reversed,"Human bulk RNA, HFpEF",Gene level,0.15960756787003852,mouse sensitivity,TRUE,10892
+HFD+L-NAME | consensus of 3,"Human bulk RNA, HFpEF",Gene level,-0.1283232611469362,mouse consensus,TRUE,10873
+HFD+L-NAME | GSE284354,"Human bulk RNA, HFrEF",Gene level,0.027127626337974303,mouse cohort,TRUE,11054
+HFD+L-NAME | GSE180065,"Human bulk RNA, HFrEF",Gene level,-0.06654639160290673,mouse cohort,TRUE,11003
+HFD+L-NAME | GSE194151,"Human bulk RNA, HFrEF",Gene level,0.04424634797904649,mouse cohort,TRUE,10972
+db/db+Aldo | GSE284354,"Human bulk RNA, HFrEF",Gene level,-0.027207585693697175,mouse cohort,TRUE,11021
+sensitivity | GSE194151 as deposited,"Human bulk RNA, HFrEF",Gene level,0.029307378050301487,mouse sensitivity,TRUE,10991
+sensitivity | GSE194151 females only,"Human bulk RNA, HFrEF",Gene level,0.008049849299700965,mouse sensitivity,TRUE,10963
+sensitivity | GSE236584 as deposited,"Human bulk RNA, HFrEF",Gene level,9.93232381086229e-4,mouse sensitivity,TRUE,10892
+sensitivity | GSE236584 reversed,"Human bulk RNA, HFrEF",Gene level,-9.93232381086229e-4,mouse sensitivity,TRUE,10892
+HFD+L-NAME | consensus of 3,"Human bulk RNA, HFrEF",Gene level,-0.013510264934450811,mouse consensus,TRUE,10873
+HFD+L-NAME | GSE284354,"Human protein, HFpEF subgroup 1",Gene level,0.029451584210406466,mouse cohort,FALSE,2086
+HFD+L-NAME | GSE180065,"Human protein, HFpEF subgroup 1",Gene level,0.011591540725676037,mouse cohort,FALSE,2082
+HFD+L-NAME | GSE194151,"Human protein, HFpEF subgroup 1",Gene level,0.05893485122452291,mouse cohort,FALSE,2083
+db/db+Aldo | GSE284354,"Human protein, HFpEF subgroup 1",Gene level,-0.016505212008442956,mouse cohort,FALSE,2046
+sensitivity | GSE194151 as deposited,"Human protein, HFpEF subgroup 1",Gene level,0.08499751307540514,mouse sensitivity,FALSE,2083
+sensitivity | GSE194151 females only,"Human protein, HFpEF subgroup 1",Gene level,0.08283956794073265,mouse sensitivity,FALSE,2078
+sensitivity | GSE236584 as deposited,"Human protein, HFpEF subgroup 1",Gene level,-0.008977126746092048,mouse sensitivity,FALSE,2032
+sensitivity | GSE236584 reversed,"Human protein, HFpEF subgroup 1",Gene level,0.008977126746092048,mouse sensitivity,FALSE,2032
+HFD+L-NAME | consensus of 3,"Human protein, HFpEF subgroup 1",Gene level,0.02938315517273507,mouse consensus,FALSE,2070
+HFD+L-NAME | GSE284354,"Human protein, HFpEF subgroup 2",Gene level,0.02555356682315095,mouse cohort,FALSE,2086
+HFD+L-NAME | GSE180065,"Human protein, HFpEF subgroup 2",Gene level,0.04771827845621011,mouse cohort,FALSE,2082
+HFD+L-NAME | GSE194151,"Human protein, HFpEF subgroup 2",Gene level,0.03852878985907061,mouse cohort,FALSE,2083
+db/db+Aldo | GSE284354,"Human protein, HFpEF subgroup 2",Gene level,-0.02772798639121723,mouse cohort,FALSE,2046
+sensitivity | GSE194151 as deposited,"Human protein, HFpEF subgroup 2",Gene level,0.04459404590585918,mouse sensitivity,FALSE,2083
+sensitivity | GSE194151 females only,"Human protein, HFpEF subgroup 2",Gene level,0.05009569277863632,mouse sensitivity,FALSE,2078
+sensitivity | GSE236584 as deposited,"Human protein, HFpEF subgroup 2",Gene level,-0.003932519772874279,mouse sensitivity,FALSE,2032
+sensitivity | GSE236584 reversed,"Human protein, HFpEF subgroup 2",Gene level,0.003932519772874279,mouse sensitivity,FALSE,2032
+HFD+L-NAME | consensus of 3,"Human protein, HFpEF subgroup 2",Gene level,0.04517584852138829,mouse consensus,FALSE,2070
+HFD+L-NAME | GSE284354,"Human nuclear RNA, all nuclei",Gene level,0.016178513505795706,mouse cohort,FALSE,12227
+HFD+L-NAME | GSE180065,"Human nuclear RNA, all nuclei",Gene level,-0.04212241317249021,mouse cohort,FALSE,12181
+HFD+L-NAME | GSE194151,"Human nuclear RNA, all nuclei",Gene level,0.056812213201239935,mouse cohort,FALSE,12232
+db/db+Aldo | GSE284354,"Human nuclear RNA, all nuclei",Gene level,-0.02759227208957914,mouse cohort,FALSE,12155
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, all nuclei",Gene level,0.042691163551150095,mouse sensitivity,FALSE,12290
+sensitivity | GSE194151 females only,"Human nuclear RNA, all nuclei",Gene level,0.022128686645311507,mouse sensitivity,FALSE,12201
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, all nuclei",Gene level,-0.036354576133367775,mouse sensitivity,FALSE,12101
+sensitivity | GSE236584 reversed,"Human nuclear RNA, all nuclei",Gene level,0.036354576133367775,mouse sensitivity,FALSE,12101
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, all nuclei",Gene level,-0.009932566808777372,mouse consensus,FALSE,11967
+HFD+L-NAME | GSE284354,"Human nuclear RNA, cardiomyocyte",Gene level,0.02482484280087383,mouse cohort,FALSE,9771
+HFD+L-NAME | GSE180065,"Human nuclear RNA, cardiomyocyte",Gene level,-0.047125912581386306,mouse cohort,FALSE,9749
+HFD+L-NAME | GSE194151,"Human nuclear RNA, cardiomyocyte",Gene level,0.02930772628272618,mouse cohort,FALSE,9757
+db/db+Aldo | GSE284354,"Human nuclear RNA, cardiomyocyte",Gene level,0.018387263950907846,mouse cohort,FALSE,9742
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, cardiomyocyte",Gene level,0.037898063854402954,mouse sensitivity,FALSE,9782
+sensitivity | GSE194151 females only,"Human nuclear RNA, cardiomyocyte",Gene level,0.013094707846334522,mouse sensitivity,FALSE,9738
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, cardiomyocyte",Gene level,-0.04459506352930768,mouse sensitivity,FALSE,9688
+sensitivity | GSE236584 reversed,"Human nuclear RNA, cardiomyocyte",Gene level,0.04459506352930768,mouse sensitivity,FALSE,9688
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, cardiomyocyte",Gene level,-0.021238161917372215,mouse consensus,FALSE,9590
+HFD+L-NAME | GSE284354,"Human nuclear RNA, fibroblast",Gene level,0.013264736775296243,mouse cohort,FALSE,8939
+HFD+L-NAME | GSE180065,"Human nuclear RNA, fibroblast",Gene level,-0.044528540118653856,mouse cohort,FALSE,8931
+HFD+L-NAME | GSE194151,"Human nuclear RNA, fibroblast",Gene level,0.030822418286571392,mouse cohort,FALSE,8913
+db/db+Aldo | GSE284354,"Human nuclear RNA, fibroblast",Gene level,0.015615580251388412,mouse cohort,FALSE,8939
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, fibroblast",Gene level,0.03675630340843906,mouse sensitivity,FALSE,8934
+sensitivity | GSE194151 females only,"Human nuclear RNA, fibroblast",Gene level,0.032486605744402146,mouse sensitivity,FALSE,8905
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, fibroblast",Gene level,-0.029271551235850835,mouse sensitivity,FALSE,8887
+sensitivity | GSE236584 reversed,"Human nuclear RNA, fibroblast",Gene level,0.029271551235850835,mouse sensitivity,FALSE,8887
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, fibroblast",Gene level,-0.01617583938281425,mouse consensus,FALSE,8804
+HFD+L-NAME | GSE284354,"Human nuclear RNA, endothelial",Gene level,-0.027169532583384698,mouse cohort,FALSE,6561
+HFD+L-NAME | GSE180065,"Human nuclear RNA, endothelial",Gene level,-0.043874861328167404,mouse cohort,FALSE,6553
+HFD+L-NAME | GSE194151,"Human nuclear RNA, endothelial",Gene level,-0.026607819013462666,mouse cohort,FALSE,6534
+db/db+Aldo | GSE284354,"Human nuclear RNA, endothelial",Gene level,-0.047597343938914315,mouse cohort,FALSE,6574
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, endothelial",Gene level,-0.03081186734144856,mouse sensitivity,FALSE,6540
+sensitivity | GSE194151 females only,"Human nuclear RNA, endothelial",Gene level,-0.06759779806290617,mouse sensitivity,FALSE,6528
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, endothelial",Gene level,-0.010512685735148736,mouse sensitivity,FALSE,6532
+sensitivity | GSE236584 reversed,"Human nuclear RNA, endothelial",Gene level,0.010512685735148736,mouse sensitivity,FALSE,6532
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, endothelial",Gene level,-0.040608614244846436,mouse consensus,FALSE,6493
+HFD+L-NAME | GSE284354,"Human bulk RNA, HFpEF",Hallmark programs,-0.12835534213685473,mouse cohort,TRUE,50
+HFD+L-NAME | GSE180065,"Human bulk RNA, HFpEF",Hallmark programs,-0.26271308523409365,mouse cohort,TRUE,50
+HFD+L-NAME | GSE194151,"Human bulk RNA, HFpEF",Hallmark programs,-0.004561824729891957,mouse cohort,TRUE,50
+db/db+Aldo | GSE284354,"Human bulk RNA, HFpEF",Hallmark programs,-0.04307322929171669,mouse cohort,TRUE,50
+sensitivity | GSE194151 as deposited,"Human bulk RNA, HFpEF",Hallmark programs,0.21661464585834334,mouse sensitivity,TRUE,50
+sensitivity | GSE194151 females only,"Human bulk RNA, HFpEF",Hallmark programs,-0.04979591836734694,mouse sensitivity,TRUE,50
+sensitivity | GSE236584 as deposited,"Human bulk RNA, HFpEF",Hallmark programs,-0.27260504201680674,mouse sensitivity,TRUE,50
+sensitivity | GSE236584 reversed,"Human bulk RNA, HFpEF",Hallmark programs,0.27260504201680674,mouse sensitivity,TRUE,50
+HFD+L-NAME | consensus of 3,"Human bulk RNA, HFpEF",Hallmark programs,-0.1942376950780312,mouse consensus,TRUE,50
+HFD+L-NAME | GSE284354,"Human bulk RNA, HFrEF",Hallmark programs,0.3349339735894358,mouse cohort,TRUE,50
+HFD+L-NAME | GSE180065,"Human bulk RNA, HFrEF",Hallmark programs,-0.027899159663865546,mouse cohort,TRUE,50
+HFD+L-NAME | GSE194151,"Human bulk RNA, HFrEF",Hallmark programs,0.45911164465786314,mouse cohort,TRUE,50
+db/db+Aldo | GSE284354,"Human bulk RNA, HFrEF",Hallmark programs,-0.16398559423769507,mouse cohort,TRUE,50
+sensitivity | GSE194151 as deposited,"Human bulk RNA, HFrEF",Hallmark programs,0.24436974789915966,mouse sensitivity,TRUE,50
+sensitivity | GSE194151 females only,"Human bulk RNA, HFrEF",Hallmark programs,0.3738295318127251,mouse sensitivity,TRUE,50
+sensitivity | GSE236584 as deposited,"Human bulk RNA, HFrEF",Hallmark programs,-0.12115246098439376,mouse sensitivity,TRUE,50
+sensitivity | GSE236584 reversed,"Human bulk RNA, HFrEF",Hallmark programs,0.12115246098439376,mouse sensitivity,TRUE,50
+HFD+L-NAME | consensus of 3,"Human bulk RNA, HFrEF",Hallmark programs,0.3009363745498199,mouse consensus,TRUE,50
+HFD+L-NAME | GSE284354,"Human protein, HFpEF subgroup 1",Hallmark programs,0.05664046673689328,mouse cohort,FALSE,42
+HFD+L-NAME | GSE180065,"Human protein, HFpEF subgroup 1",Hallmark programs,-0.07770845150311968,mouse cohort,FALSE,42
+HFD+L-NAME | GSE194151,"Human protein, HFpEF subgroup 1",Hallmark programs,0.11028279718013127,mouse cohort,FALSE,42
+db/db+Aldo | GSE284354,"Human protein, HFpEF subgroup 1",Hallmark programs,0.060205818005023906,mouse cohort,FALSE,42
+sensitivity | GSE194151 as deposited,"Human protein, HFpEF subgroup 1",Hallmark programs,0.2149744753261486,mouse sensitivity,FALSE,42
+sensitivity | GSE194151 females only,"Human protein, HFpEF subgroup 1",Hallmark programs,0.23409772303703102,mouse sensitivity,FALSE,42
+sensitivity | GSE236584 as deposited,"Human protein, HFpEF subgroup 1",Hallmark programs,0.11514463981849121,mouse sensitivity,FALSE,42
+sensitivity | GSE236584 reversed,"Human protein, HFpEF subgroup 1",Hallmark programs,-0.11514463981849121,mouse sensitivity,FALSE,42
+HFD+L-NAME | consensus of 3,"Human protein, HFpEF subgroup 1",Hallmark programs,0.08710801393728224,mouse consensus,FALSE,42
+HFD+L-NAME | GSE284354,"Human protein, HFpEF subgroup 2",Hallmark programs,0.12956810631229235,mouse cohort,FALSE,42
+HFD+L-NAME | GSE180065,"Human protein, HFpEF subgroup 2",Hallmark programs,-0.019204278421521757,mouse cohort,FALSE,42
+HFD+L-NAME | GSE194151,"Human protein, HFpEF subgroup 2",Hallmark programs,0.07916700429462767,mouse cohort,FALSE,42
+db/db+Aldo | GSE284354,"Human protein, HFpEF subgroup 2",Hallmark programs,-0.06911919617535046,mouse cohort,FALSE,42
+sensitivity | GSE194151 as deposited,"Human protein, HFpEF subgroup 2",Hallmark programs,0.09294222510331415,mouse sensitivity,FALSE,42
+sensitivity | GSE194151 females only,"Human protein, HFpEF subgroup 2",Hallmark programs,0.22842557329227778,mouse sensitivity,FALSE,42
+sensitivity | GSE236584 as deposited,"Human protein, HFpEF subgroup 2",Hallmark programs,-0.1459363098614375,mouse sensitivity,FALSE,42
+sensitivity | GSE236584 reversed,"Human protein, HFpEF subgroup 2",Hallmark programs,0.1459363098614375,mouse sensitivity,FALSE,42
+HFD+L-NAME | consensus of 3,"Human protein, HFpEF subgroup 2",Hallmark programs,0.13605056316343894,mouse consensus,FALSE,42
+HFD+L-NAME | GSE284354,"Human nuclear RNA, all nuclei",Hallmark programs,0.24849939975990396,mouse cohort,FALSE,50
+HFD+L-NAME | GSE180065,"Human nuclear RNA, all nuclei",Hallmark programs,0.17493397358943577,mouse cohort,FALSE,50
+HFD+L-NAME | GSE194151,"Human nuclear RNA, all nuclei",Hallmark programs,0.5228811524609844,mouse cohort,FALSE,50
+db/db+Aldo | GSE284354,"Human nuclear RNA, all nuclei",Hallmark programs,-0.13085234093637454,mouse cohort,FALSE,50
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, all nuclei",Hallmark programs,0.4689075630252101,mouse sensitivity,FALSE,50
+sensitivity | GSE194151 females only,"Human nuclear RNA, all nuclei",Hallmark programs,0.4768787515006002,mouse sensitivity,FALSE,50
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, all nuclei",Hallmark programs,-0.09723889555822329,mouse sensitivity,FALSE,50
+sensitivity | GSE236584 reversed,"Human nuclear RNA, all nuclei",Hallmark programs,0.09723889555822329,mouse sensitivity,FALSE,50
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, all nuclei",Hallmark programs,0.30948379351740696,mouse consensus,FALSE,50
+HFD+L-NAME | GSE284354,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.2016326530612245,mouse cohort,FALSE,49
+HFD+L-NAME | GSE180065,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.09959183673469388,mouse cohort,FALSE,49
+HFD+L-NAME | GSE194151,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.5033673469387755,mouse cohort,FALSE,49
+db/db+Aldo | GSE284354,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.01183673469387755,mouse cohort,FALSE,49
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.44173469387755104,mouse sensitivity,FALSE,49
+sensitivity | GSE194151 females only,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.4751020408163265,mouse sensitivity,FALSE,49
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, cardiomyocyte",Hallmark programs,-0.07510204081632653,mouse sensitivity,FALSE,49
+sensitivity | GSE236584 reversed,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.07510204081632653,mouse sensitivity,FALSE,49
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, cardiomyocyte",Hallmark programs,0.19816326530612244,mouse consensus,FALSE,49
+HFD+L-NAME | GSE284354,"Human nuclear RNA, fibroblast",Hallmark programs,0.1906842737094838,mouse cohort,FALSE,50
+HFD+L-NAME | GSE180065,"Human nuclear RNA, fibroblast",Hallmark programs,0.1404561824729892,mouse cohort,FALSE,50
+HFD+L-NAME | GSE194151,"Human nuclear RNA, fibroblast",Hallmark programs,0.4290516206482593,mouse cohort,FALSE,50
+db/db+Aldo | GSE284354,"Human nuclear RNA, fibroblast",Hallmark programs,-0.03577430972388956,mouse cohort,FALSE,50
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, fibroblast",Hallmark programs,0.4654501800720288,mouse sensitivity,FALSE,50
+sensitivity | GSE194151 females only,"Human nuclear RNA, fibroblast",Hallmark programs,0.38785114045618246,mouse sensitivity,FALSE,50
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, fibroblast",Hallmark programs,-0.08244897959183674,mouse sensitivity,FALSE,50
+sensitivity | GSE236584 reversed,"Human nuclear RNA, fibroblast",Hallmark programs,0.08244897959183674,mouse sensitivity,FALSE,50
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, fibroblast",Hallmark programs,0.2834573829531813,mouse consensus,FALSE,50
+HFD+L-NAME | GSE284354,"Human nuclear RNA, endothelial",Hallmark programs,0.19520408163265307,mouse cohort,FALSE,49
+HFD+L-NAME | GSE180065,"Human nuclear RNA, endothelial",Hallmark programs,0.06346938775510204,mouse cohort,FALSE,49
+HFD+L-NAME | GSE194151,"Human nuclear RNA, endothelial",Hallmark programs,0.3033673469387755,mouse cohort,FALSE,49
+db/db+Aldo | GSE284354,"Human nuclear RNA, endothelial",Hallmark programs,-0.07683673469387756,mouse cohort,FALSE,49
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, endothelial",Hallmark programs,0.2507142857142857,mouse sensitivity,FALSE,49
+sensitivity | GSE194151 females only,"Human nuclear RNA, endothelial",Hallmark programs,0.14744897959183673,mouse sensitivity,FALSE,49
+sensitivity | GSE236584 as deposited,"Human nuclear RNA, endothelial",Hallmark programs,0.01663265306122449,mouse sensitivity,FALSE,49
+sensitivity | GSE236584 reversed,"Human nuclear RNA, endothelial",Hallmark programs,-0.01663265306122449,mouse sensitivity,FALSE,49
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, endothelial",Hallmark programs,0.1873469387755102,mouse consensus,FALSE,49
+HFD+L-NAME | GSE284354,"Human bulk RNA, HFpEF",OxPhos genes,-0.2564169478815148,mouse cohort,TRUE,126
+HFD+L-NAME | GSE180065,"Human bulk RNA, HFpEF",OxPhos genes,-0.21593400824896888,mouse cohort,TRUE,126
+HFD+L-NAME | GSE194151,"Human bulk RNA, HFpEF",OxPhos genes,-0.0426636670416198,mouse cohort,TRUE,126
+db/db+Aldo | GSE284354,"Human bulk RNA, HFpEF",OxPhos genes,0.05177052868391451,mouse cohort,TRUE,126
+sensitivity | GSE194151 as deposited,"Human bulk RNA, HFpEF",OxPhos genes,-0.0028706411698537684,mouse sensitivity,TRUE,126
+sensitivity | GSE194151 females only,"Human bulk RNA, HFpEF",OxPhos genes,-0.03532658417697788,mouse sensitivity,TRUE,126
+HFD+L-NAME | consensus of 3,"Human bulk RNA, HFpEF",OxPhos genes,-0.2544791901012373,mouse consensus,TRUE,126
+HFD+L-NAME | GSE284354,"Human bulk RNA, HFrEF",OxPhos genes,-0.2636400449943757,mouse cohort,TRUE,126
+HFD+L-NAME | GSE180065,"Human bulk RNA, HFrEF",OxPhos genes,-0.11081514810648668,mouse cohort,TRUE,126
+HFD+L-NAME | GSE194151,"Human bulk RNA, HFrEF",OxPhos genes,0.014875140607424071,mouse cohort,TRUE,126
+db/db+Aldo | GSE284354,"Human bulk RNA, HFrEF",OxPhos genes,-0.11309486314210723,mouse cohort,TRUE,126
+sensitivity | GSE194151 as deposited,"Human bulk RNA, HFrEF",OxPhos genes,-0.020376452943382077,mouse sensitivity,TRUE,126
+sensitivity | GSE194151 females only,"Human bulk RNA, HFrEF",OxPhos genes,-0.11688038995125609,mouse sensitivity,TRUE,126
+HFD+L-NAME | consensus of 3,"Human bulk RNA, HFrEF",OxPhos genes,-0.14469291338582677,mouse consensus,TRUE,126
+HFD+L-NAME | GSE284354,"Human protein, HFpEF subgroup 1",OxPhos genes,0.23205399325084364,mouse cohort,FALSE,126
+HFD+L-NAME | GSE180065,"Human protein, HFpEF subgroup 1",OxPhos genes,0.07678740157480315,mouse cohort,FALSE,126
+HFD+L-NAME | GSE194151,"Human protein, HFpEF subgroup 1",OxPhos genes,0.017202849643794527,mouse cohort,FALSE,126
+db/db+Aldo | GSE284354,"Human protein, HFpEF subgroup 1",OxPhos genes,0.05057667791526059,mouse cohort,FALSE,126
+sensitivity | GSE194151 as deposited,"Human protein, HFpEF subgroup 1",OxPhos genes,0.007040119985001874,mouse sensitivity,FALSE,126
+sensitivity | GSE194151 females only,"Human protein, HFpEF subgroup 1",OxPhos genes,0.07466966629171354,mouse sensitivity,FALSE,126
+HFD+L-NAME | consensus of 3,"Human protein, HFpEF subgroup 1",OxPhos genes,0.11263892013498313,mouse consensus,FALSE,126
+HFD+L-NAME | GSE284354,"Human protein, HFpEF subgroup 2",OxPhos genes,0.2074450693663292,mouse cohort,FALSE,126
+HFD+L-NAME | GSE180065,"Human protein, HFpEF subgroup 2",OxPhos genes,0.1393535808023997,mouse cohort,FALSE,126
+HFD+L-NAME | GSE194151,"Human protein, HFpEF subgroup 2",OxPhos genes,0.10135433070866141,mouse cohort,FALSE,126
+db/db+Aldo | GSE284354,"Human protein, HFpEF subgroup 2",OxPhos genes,0.17818072740907387,mouse cohort,FALSE,126
+sensitivity | GSE194151 as deposited,"Human protein, HFpEF subgroup 2",OxPhos genes,0.04158380202474691,mouse sensitivity,FALSE,126
+sensitivity | GSE194151 females only,"Human protein, HFpEF subgroup 2",OxPhos genes,0.0821687289088864,mouse sensitivity,FALSE,126
+HFD+L-NAME | consensus of 3,"Human protein, HFpEF subgroup 2",OxPhos genes,0.17376527934008248,mouse consensus,FALSE,126
+HFD+L-NAME | GSE284354,"Human nuclear RNA, all nuclei",OxPhos genes,-0.1736893731133424,mouse cohort,FALSE,126
+HFD+L-NAME | GSE180065,"Human nuclear RNA, all nuclei",OxPhos genes,-0.08692417757419195,mouse cohort,FALSE,126
+HFD+L-NAME | GSE194151,"Human nuclear RNA, all nuclei",OxPhos genes,-0.11169837809131705,mouse cohort,FALSE,126
+db/db+Aldo | GSE284354,"Human nuclear RNA, all nuclei",OxPhos genes,-0.06201199264929499,mouse cohort,FALSE,126
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, all nuclei",OxPhos genes,-0.1352697145319962,mouse sensitivity,FALSE,126
+sensitivity | GSE194151 females only,"Human nuclear RNA, all nuclei",OxPhos genes,-0.1696548290165349,mouse sensitivity,FALSE,126
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, all nuclei",OxPhos genes,-0.12421596360505516,mouse consensus,FALSE,126
+HFD+L-NAME | GSE284354,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.20785076000234798,mouse cohort,FALSE,126
+HFD+L-NAME | GSE180065,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.13603844390853767,mouse cohort,FALSE,126
+HFD+L-NAME | GSE194151,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.15977190443210607,mouse cohort,FALSE,126
+db/db+Aldo | GSE284354,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.16520732284321651,mouse cohort,FALSE,126
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.17258653326889625,mouse sensitivity,FALSE,126
+sensitivity | GSE194151 females only,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.2272586833576927,mouse sensitivity,FALSE,126
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, cardiomyocyte",OxPhos genes,-0.17672309065792569,mouse consensus,FALSE,126
+HFD+L-NAME | GSE284354,"Human nuclear RNA, fibroblast",OxPhos genes,-0.11341423338514602,mouse cohort,FALSE,79
+HFD+L-NAME | GSE180065,"Human nuclear RNA, fibroblast",OxPhos genes,-0.03562604218913097,mouse cohort,FALSE,79
+HFD+L-NAME | GSE194151,"Human nuclear RNA, fibroblast",OxPhos genes,0.055976825428019586,mouse cohort,FALSE,79
+db/db+Aldo | GSE284354,"Human nuclear RNA, fibroblast",OxPhos genes,0.15848537592916787,mouse cohort,FALSE,79
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, fibroblast",OxPhos genes,0.06794143064561978,mouse sensitivity,FALSE,79
+sensitivity | GSE194151 females only,"Human nuclear RNA, fibroblast",OxPhos genes,0.07727698731082765,mouse sensitivity,FALSE,79
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, fibroblast",OxPhos genes,-0.0359668447792559,mouse consensus,FALSE,79
+HFD+L-NAME | GSE284354,"Human nuclear RNA, endothelial",OxPhos genes,0.017517366354575657,mouse cohort,FALSE,43
+HFD+L-NAME | GSE180065,"Human nuclear RNA, endothelial",OxPhos genes,0.0507399577167019,mouse cohort,FALSE,43
+HFD+L-NAME | GSE194151,"Human nuclear RNA, endothelial",OxPhos genes,0.07792207792207792,mouse cohort,FALSE,43
+db/db+Aldo | GSE284354,"Human nuclear RNA, endothelial",OxPhos genes,0.016158260344306855,mouse cohort,FALSE,43
+sensitivity | GSE194151 as deposited,"Human nuclear RNA, endothelial",OxPhos genes,0.1454243430987617,mouse sensitivity,FALSE,43
+sensitivity | GSE194151 females only,"Human nuclear RNA, endothelial",OxPhos genes,-0.036846874056176385,mouse sensitivity,FALSE,43
+HFD+L-NAME | consensus of 3,"Human nuclear RNA, endothelial",OxPhos genes,0.05678042887345213,mouse consensus,FALSE,43

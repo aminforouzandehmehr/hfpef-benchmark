@@ -1,0 +1,4 @@
+file,origin,note
+expr_dbdbAldo_log.rds,"GSE284354 (batch-corrected normalised counts of the 15 db/db+Aldo-study animals, log2)",Re-analysis of public data. No data were generated in this study.
+samples_dbdbAldo.csv,"GSE284354 sample labels (treatment, sex) with the labels used here",Re-analysis of public data. No data were generated in this study.
+phenotypes_dbdbAldo.csv,GSE284354 associated morphometry and echocardiography table,Re-analysis of public data. No data were generated in this study.
