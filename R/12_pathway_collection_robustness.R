@@ -31,11 +31,13 @@
 #   - a rarefaction curve, subsampling k of the 50 Hallmark pathways, which
 #     shows directly how the estimate and its spread depend on k.
 #
-# NOTE FOR THIS RELEASE. Other scripts reuse only the top of this file: the loaders of the
+# NOTE FOR THIS RELEASE. Other scripts reuse the top of this file: the loaders of the
 # TAC and HFD+L-NAME cohorts (GSE322779, GSE283181, GSE284354, GSE180065), up to the line
-# that reads the gene sets (`cur <- read_csv(...)`). The rest is the original analysis. It is
-# not part of the run order, and it refers to the earlier scripts R/02 and R/10, which are
-# not part of this release.
+# that reads the gene sets (`cur <- read_csv(...)`). The whole script is run for Figure 2B,
+# which plots results/pathway_rarefaction.csv. The other two tables it writes belong to the
+# earlier five-pair summary: their estimates equal those of R/18, but their intervals
+# resample genes or pathways instead of animals. The paper's intervals come from R/18 and R/18b.
+# The comments refer to the earlier scripts R/02 and R/10, which are not part of this release.
 #
 # Run from repo root:  Rscript R/12_pathway_collection_robustness.R
 # =========================================================

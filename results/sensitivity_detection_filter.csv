@@ -1,0 +1,37 @@
+set,pair,filter,n_genes,rho_gene
+primary,GSE284354 vs GSE180065,none,32529,0.07278165818405044
+primary,GSE284354 vs GSE180065,non-zero in >=2 samples of both (primary rule),23838,0.07753492544419072
+primary,GSE284354 vs GSE180065,non-zero in >=half the samples of both,18430,0.10855082623172342
+primary,GSE284354 vs GSE180065,mean log expression >=1 in both,17642,0.11380895701243403
+primary,GSE284354 vs GSE194151,none,26324,0.19934368780860856
+primary,GSE284354 vs GSE194151,non-zero in >=2 samples of both (primary rule),20434,0.19890920725657485
+primary,GSE284354 vs GSE194151,non-zero in >=half the samples of both,17489,0.21074624495052996
+primary,GSE284354 vs GSE194151,mean log expression >=1 in both,12144,0.25394567701969567
+primary,GSE180065 vs GSE194151,none,27401,0.2941764084720766
+primary,GSE180065 vs GSE194151,non-zero in >=2 samples of both (primary rule),18834,0.22293589378491116
+primary,GSE180065 vs GSE194151,non-zero in >=half the samples of both,15517,0.23155564794798678
+primary,GSE180065 vs GSE194151,mean log expression >=1 in both,12105,0.3141588758773352
+GSE236584 as deposited,GSE284354 vs GSE236584,none,30979,0.06009546009514244
+GSE236584 as deposited,GSE284354 vs GSE236584,non-zero in >=2 samples of both (primary rule),24631,0.055635231977874886
+GSE236584 as deposited,GSE284354 vs GSE236584,non-zero in >=half the samples of both,20792,0.048368896420533034
+GSE236584 as deposited,GSE284354 vs GSE236584,mean log expression >=1 in both,13020,0.017366951709955825
+GSE236584 reversed,GSE284354 vs GSE236584,none,30979,-0.06009546009514244
+GSE236584 reversed,GSE284354 vs GSE236584,non-zero in >=2 samples of both (primary rule),24631,-0.055635231977874886
+GSE236584 reversed,GSE284354 vs GSE236584,non-zero in >=half the samples of both,20792,-0.048368896420533034
+GSE236584 reversed,GSE284354 vs GSE236584,mean log expression >=1 in both,13020,-0.017366951709955825
+GSE236584 as deposited,GSE180065 vs GSE236584,none,32960,0.16612368890959783
+GSE236584 as deposited,GSE180065 vs GSE236584,non-zero in >=2 samples of both (primary rule),22340,0.12830720943137366
+GSE236584 as deposited,GSE180065 vs GSE236584,non-zero in >=half the samples of both,17226,0.12745301339753765
+GSE236584 as deposited,GSE180065 vs GSE236584,mean log expression >=1 in both,12683,0.16227275102506292
+GSE236584 reversed,GSE180065 vs GSE236584,none,32960,-0.16612368890959783
+GSE236584 reversed,GSE180065 vs GSE236584,non-zero in >=2 samples of both (primary rule),22340,-0.12830720943137366
+GSE236584 reversed,GSE180065 vs GSE236584,non-zero in >=half the samples of both,17226,-0.12745301339753765
+GSE236584 reversed,GSE180065 vs GSE236584,mean log expression >=1 in both,12683,-0.16227275102506292
+GSE236584 as deposited,GSE194151 vs GSE236584,none,24931,0.38543651684342706
+GSE236584 as deposited,GSE194151 vs GSE236584,non-zero in >=2 samples of both (primary rule),18731,0.37778672485970344
+GSE236584 as deposited,GSE194151 vs GSE236584,non-zero in >=half the samples of both,15824,0.35114060831896116
+GSE236584 as deposited,GSE194151 vs GSE236584,mean log expression >=1 in both,11457,0.3430859292273201
+GSE236584 reversed,GSE194151 vs GSE236584,none,24931,-0.38543651684342706
+GSE236584 reversed,GSE194151 vs GSE236584,non-zero in >=2 samples of both (primary rule),18731,-0.37778672485970344
+GSE236584 reversed,GSE194151 vs GSE236584,non-zero in >=half the samples of both,15824,-0.35114060831896116
+GSE236584 reversed,GSE194151 vs GSE236584,mean log expression >=1 in both,11457,-0.3430859292273201
