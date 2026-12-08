@@ -13,10 +13,11 @@
 #   SE (z), adjusted, t   coverage 92.2-100% in all 40 cells, median 97.9%
 #                         (conservative where a cohort has two animals per
 #                         stratum); under no shared effect 1-9% of intervals
-#                         exclude zero; at +/-1 the hull covered 97-98%
+#                         exclude zero; at +/-1 the hull covered 97-99%
 #   SE (z), plain, t      89.9-100%, median 96.0%                 <- reported beside it
 #   SE (z), normal        80-87% at worst (adjusted 87%, plain 80%): too narrow
-#   percentile            0% at gene level when agreement is high
+#   percentile            at gene level 3-50% when agreement is high, and 0% when
+#                         the true effects are identical and strong
 #   basic                 0.6-83%
 # Differences (pathway minus gene), SE (raw): adjusted, t 92.1-100%; plain, t
 # 89.2-100%; normal multipliers 80-88% at worst.

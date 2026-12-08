@@ -157,8 +157,8 @@ make_truth <- function(share, scale, spread_curated = FALSE) {
   list(EA = scale * SD_REF * (0.9 * pA + 0.35 * gA), EB = scale * SD_REF * (0.9 * pB + 0.35 * gB))
 }
 # Effect size is set so that the simulated statistics fall where the real ones do: with scale 2,
-# "high agreement" gives gene-level 0.09-0.18 and Hallmark 0.40-0.51 (observed: 0.08-0.22 and
-# 0.32-0.60), bootstrap SDs of 0.01-0.03 and 0.10-0.14 (observed: 0.015-0.026 and 0.11-0.16)
+# "high agreement" gives gene-level 0.11-0.21 and Hallmark 0.45-0.54 (observed: 0.08-0.22 and
+# 0.31-0.60), bootstrap SDs of 0.01-0.03 and 0.10-0.14 (observed: 0.015-0.026 and 0.11-0.16)
 EFFECT_SCALE <- as.numeric(Sys.getenv("EFFECT_SCALE", "2"))
 STRONG_MULT  <- as.numeric(Sys.getenv("STRONG_MULT", "6"))
 TRUTH <- list(`no shared effect` = make_truth(0,    EFFECT_SCALE),   # each laboratory responds, independently

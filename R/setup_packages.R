@@ -1,5 +1,5 @@
-# Restore the analysis environment on R 4.6.1 (arm64).
-# The R 4.5.2 library used for the original analysis is gone after the R upgrade.
+# Installs any missing R packages for the analyses and prints their versions.
+# Tested with R 4.6.1 on an Apple silicon (arm64) Mac.
 options(repos = c(CRAN = "https://cloud.r-project.org"), timeout = 1200)
 
 lib <- Sys.getenv("R_LIBS_USER")

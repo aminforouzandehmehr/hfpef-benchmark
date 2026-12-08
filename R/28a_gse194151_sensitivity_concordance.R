@@ -1,11 +1,10 @@
 # =========================================================
 # 28a. GSE194151: SAMPLE SELECTION AND SEX WEIGHTING, CROSS-LABORATORY CONCORDANCE
 #
-# Added in the revision (Physiological Genomics, reviewer 2, comment 3): all 12 libraries
-# excluded from the primary analysis are male, and the primary estimate gives the two
-# remaining males 50% of the weight of GSE194151. This script asks whether the
-# concordance of GSE194151 with the other two primary cohorts depends on (i) which
-# animals are used and (ii) how the two sexes are weighted.
+# Added in the revision: all 12 libraries excluded from the primary analysis are male, and
+# the primary estimate gives the two remaining males 50% of the weight of GSE194151. This
+# script asks whether the concordance of GSE194151 with the other two primary cohorts
+# depends on (i) which animals are used and (ii) how the two sexes are weighted.
 #
 # DESIGN, FIXED BEFORE ANY RESULT WAS LOOKED AT
 #   sample sets   unflagged (18; 7 F + 2 M per arm; PRIMARY)      -> R/18

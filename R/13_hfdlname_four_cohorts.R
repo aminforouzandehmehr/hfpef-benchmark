@@ -19,10 +19,10 @@
 #
 # PART A is an independence audit. GSE285966 looked like an independent
 # db/db+Aldo replicate and turned out to be the same 15 animals as GSE284354;
-# a raw profile correlation did NOT reveal it (0.83 matched vs 0.81 mismatched)
-# because the common expression baseline dominates. The test that works is the
-# correlation of per-sample residuals from each cohort's own mean. Every cohort
-# pair here is screened that way before any of it is believed.
+# a raw profile correlation did NOT reveal it (matched and mismatched animals
+# correlate almost equally) because the common expression baseline dominates. The
+# test that works is the correlation of per-sample residuals from each cohort's
+# own mean. Every cohort pair here is screened that way before any of it is believed.
 #
 # PART B repeats the R/12 measurement (gene level, and pathway level under
 # three collections) on all six pairs, with the pairwise gene universes used
@@ -152,7 +152,7 @@ names(DAT) <- names(COHORTS)
 # (sample minus its own cohort's gene mean) against every sample of the other
 # cohort. Independent cohorts give a background near zero. A shared animal
 # shows up as an outlier near the within-animal value seen for GSE285966
-# (median 0.786 there, against -0.063 for mismatched animals).
+# (median 0.77 there, against -0.06 for mismatched animals; computed in R/20).
 # =========================================================
 message("\n=== PART A: independence audit ===")
 audit <- list()

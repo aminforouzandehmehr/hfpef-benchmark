@@ -8,8 +8,8 @@
 #   - it can take only 85 distinct values;
 #   - its null standard deviation is 0.378;
 #   - the smallest attainable value that is significant at one-sided 0.05
-#     is 0.619, and the next attainable values above it are 0.690, 0.714,
-#     0.738.
+#     is 0.619, and the next attainable values above it are 0.643, 0.667,
+#     0.690.
 #
 # So "pathway agreement never fell below 0.714 in five model pairs" may be
 # a statement about the granularity of an eight-point rank correlation

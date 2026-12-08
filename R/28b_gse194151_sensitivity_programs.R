@@ -1,7 +1,7 @@
 # =========================================================
 # 28b. GSE194151: does the choice of animals or of sex weights change the program-level results?
 #
-# QUESTION (reviewer 2, comment 3, Physiological Genomics)
+# QUESTION
 #   Twelve GSE194151 libraries were excluded and all are male, so the two males that remain
 #   (2 per diet group) get 50% of the weight in the primary estimate. Do the nine stable
 #   Hallmark programs, the oxidative phosphorylation result and the comparison with human
