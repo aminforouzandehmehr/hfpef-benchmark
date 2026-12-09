@@ -8,7 +8,7 @@ The [Zenodo archive](https://doi.org/10.5281/zenodo.24827157) preserves release 
 
 ## Results and supplements
 
-- [Result tables](results/) contain the 45 CSV files reproduced in a clean run. The scripts also write the larger simulation and resampling files.
+- [Result tables](results/) contain the 46 CSV files reproduced in a clean run. The scripts also write the larger simulation and resampling files.
 - [Supplementary tables](supplementary/Supplementary_Tables.docx) and [supplementary figures](supplementary/Supplementary_Figures.docx) are the finished Word files. The main figures accompany the article. Supplementary Figure S8 uses an additional dataset, GSE275031, and is supplied as a finished figure only.
 - [GSE194151 sequencing audit](audit/README.md) explains how individual runs were checked for liver and cardiac RNA markers (Table S12).
 - [Input provenance](data/processed/PROVENANCE.csv) and [gene set definitions](doc/geneset_provenance.md) describe the files used in the analyses.
@@ -49,9 +49,16 @@ Rscript R/28d_hub_genes_check.R
 Rscript R/12_pathway_collection_robustness.R
 Rscript R/17_sensitivity_detection_filter.R
 Rscript R/20_supplementary_inputs.R
+Rscript R/29_human_clinical_characteristics.R
 ```
 
-Scripts 18 and 18b produce the cross-laboratory comparisons (Table 2). Scripts 19 and 26 and their companion scripts compare human references and gene sets (Table 3). Scripts 24 and 24b calibrate the intervals. Scripts 28a through 28d examine sample selection, sex weighting and the three hub genes (Tables S11 and S13). Script 12 shows how the pathway estimate depends on the number of pathways (Figure 2B), script 17 tests the gene detection filter (Table S1), and script 20 checks that the cohorts are independent and summarizes selected stress markers (Table S10 and the values behind Figures S1 and S9). Scripts 11 through 13 also supply data-loading functions to the other scripts. In code comments, “submitted” refers to the October 2026 journal submission.
+Scripts 18 and 18b produce the cross-laboratory comparisons (Table 2). Scripts 19 and 26 and their companion scripts compare human references and gene sets (Table 3). Scripts 24 and 24b calibrate the intervals. Scripts 28a through 28d examine sample selection, sex weighting and the three hub genes (Tables S11 and S13). Script 12 shows how the pathway estimate depends on the number of pathways (Figure 2B), script 17 tests the gene detection filter (Table S1), and script 20 checks that the cohorts are independent and summarizes selected stress markers (Table S10 and the values behind Figures S1 and S9). Script 29 summarizes the characteristics of the human participants (Table S14). Scripts 11 through 13 also supply data-loading functions to the other scripts. In code comments, “submitted” refers to the October 2026 journal submission.
+
+## Changes
+
+- 2026-12-04: first release of v1.0.0.
+- 2026-12-08: added the scripts and result tables for Figure 2B, Table S1, Table S10 and Figures S1 and S9, which had been left out, and corrected figures and wording in code comments.
+- 2026-12-08: for the journal's format at revision, renamed the supplements to "Supplemental", removed table shading, added the number and sex of animals to the figure legends, and corrected the folder named under Table S12. Added Table S14 (characteristics of the human participants) with script 29 and its result table. No other code or results changed.
 
 ## License
 
