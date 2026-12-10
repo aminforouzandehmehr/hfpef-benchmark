@@ -57,8 +57,8 @@ Scripts 18 and 18b produce the cross-laboratory comparisons (Table 2). Scripts 1
 ## Changes
 
 - 2026-12-04: first release of v1.0.0.
-- 2026-12-08: added the scripts and result tables for Figure 2B, Table S1, Table S10 and Figures S1 and S9, which had been left out, and corrected figures and wording in code comments.
-- 2026-12-08: for the journal's format at revision, renamed the supplements to "Supplemental", removed table shading, added the number and sex of animals to the figure legends, and corrected the folder named under Table S12. Added Table S14 (characteristics of the human participants) with script 29 and its result table. No other code or results changed.
+- 2026-12-08: added the scripts and result tables for Figure 2B, Table S1, Table S10 and Figures S1 and S9, and corrected figures and wording in code comments.
+- 2026-12-08: for the journal's format at revision, renamed the supplements to "Supplemental", removed table shading, added the number and sex of animals to the figure legends, and corrected the folder named under Table S12. Added Table S14 (characteristics of the human participants) with script 29 and its result table.
 
 ## License
 
